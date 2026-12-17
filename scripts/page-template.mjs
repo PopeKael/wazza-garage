@@ -3,12 +3,12 @@ export const externalLinkAttributes = 'target="_blank" rel="noopener noreferrer"
 export function pageHeader(prefix = '../', current = '') {
   const item = (label, href, id) => '<a ' + (current === id ? 'aria-current="page" ' : '') +
     'href="' + href + '">' + label + '</a>';
-  return '<a class="skip-link" href="#main">Skip to content</a><header class="site-header shell">' +
-    '<a class="brand" href="/"><img class="brand-mark" src="' + prefix + 'assets/garage-emblem.svg" alt="" width="44" height="44"><span>Garage<br>Alchemy</span></a>' +
-    '<nav aria-label="Main navigation">' + item('Explore', prefix + '#explore', 'explore') +
-    item('Marketplace', prefix + 'marketplace/', 'marketplace') + item('Projects', prefix + '#projects', 'projects') +
-    item('Community', prefix + '#community', 'community') + '</nav>' +
-    '<a class="header-link" href="https://discord.gg/PFENZwaqZy" ' + externalLinkAttributes + '>Join Discord ↗</a></header>';
+  return '<!-- SITE_HEADER_START --><a class="skip-link" href="#main">Skip to content</a><header class="site-header shell' + (current === 'home' ? ' archive-header' : '') + '">' +
+    '<a class="brand" href="/"><img class="brand-mark" src="/assets/garage-emblem.svg" alt="" width="44" height="44"><span>Garage<br>Alchemy</span></a>' +
+    '<nav aria-label="Main navigation">' + item('Home', '/', 'home') + item('AI Workshop', '/ai/', 'ai') +
+    item('Marketplace', '/marketplace/', 'marketplace') + item('Projects', '/#workbench', 'projects') +
+    item('Community', '/#closing', 'community') + '</nav>' +
+    '<a class="header-link" href="https://discord.gg/PFENZwaqZy" ' + externalLinkAttributes + '>Join Discord ↗</a></header><!-- SITE_HEADER_END -->';
 }
 
 export function pageFooter(prefix = '../') {

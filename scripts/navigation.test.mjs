@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { pageHeader, pageFooter } from './page-template.mjs';
 
-const pages = ['index.html', 'marketplace/index.html', 'marketplace/methodology.html',
+const pages = ['index.html', 'ai/index.html', 'marketplace/index.html', 'marketplace/methodology.html',
   'marketplace/sources.html', 'workshop-archive.html'];
 const root = new URL('../', import.meta.url);
 const attr = (tag, name) => tag.match(new RegExp('\\s' + name + '="([^"]*)"', 'i'))?.[1];

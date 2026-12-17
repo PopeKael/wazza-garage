@@ -1,6 +1,16 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { generalScore, formatPrice, sortPlans, validateDataset, validateResearch, categories } from '../marketplace/js/assessment.js';
-import { readingPage, externalLinkAttributes } from './page-template.mjs';
+import { readingPage, pageHeader, externalLinkAttributes } from './page-template.mjs';
+
+// Keep the shared navigation in sync on the hand-authored public pages.
+for (const [file, current] of [['index.html', 'home'], ['ai/index.html', 'ai'], ['marketplace/index.html', 'marketplace']]) {
+  const url = new URL('../' + file, import.meta.url);
+  const html = await readFile(url, 'utf8');
+  const marked = /<!-- SITE_HEADER_START -->[\s\S]*?<!-- SITE_HEADER_END -->/;
+  const previous = /<a class="skip-link"[^>]*>[\s\S]*?<\/header>/;
+  if (!marked.test(html) && !previous.test(html)) throw new Error('Missing shared header in ' + file);
+  await writeFile(url, html.replace(marked.test(html) ? marked : previous, pageHeader('/', current)));
+}
 
 const data = JSON.parse(await readFile(new URL('../marketplace/data/marketplace.v1.json', import.meta.url), 'utf8'));
 const guides = JSON.parse(await readFile(new URL('../marketplace/data/provider-guides.v1.json', import.meta.url), 'utf8'));

@@ -3,8 +3,8 @@ import assert from 'node:assert/strict';
 import { readFile, access } from 'node:fs/promises';
 
 const root = new URL('../', import.meta.url);
-const pages = ['index.html', 'marketplace/index.html', 'marketplace/methodology.html',
-  'marketplace/sources.html', 'workshop-archive.html'];
+const pages = ['index.html', 'ai/index.html', 'marketplace/index.html', 'marketplace/methodology.html',
+  'marketplace/sources.html'];
 
 test('public pages share the bronze emblem and link home', async () => {
   for (const page of pages) {
@@ -13,17 +13,24 @@ test('public pages share the bronze emblem and link home', async () => {
     const brand = html.match(/<a class="brand" href="([^"]+)"><img class="brand-mark" src="([^"]+)" alt=""/);
     assert.ok(brand, page + ' has an accessible brand link');
     assert.equal(brand[1], '/', page + ' links home');
-    assert.equal(new URL(brand[2], url).href, new URL('assets/garage-emblem.svg', root).href);
-    await access(new URL(brand[2], url));
+    assert.equal(brand[2], '/assets/garage-emblem.svg');
+    await access(new URL(brand[2].slice(1), root));
   }
 });
 
-test('homepage retains the headline, primary action and featured chart', async () => {
-  const html = await readFile(new URL('index.html', root), 'utf8');
+test('AI Workshop retains the headline, primary action and featured chart', async () => {
+  const html = await readFile(new URL('ai/index.html', root), 'utf8');
   for (const text of ['Exploring artificial intelligence,', 'one practical question at a time.',
     'Curious about artificial intelligence but not sure where to begin?', 'What does AI really cost?',
     'Explore the AI Index', 'Open the index', 'NO SMOKE. NO MIRRORS.']) {
     assert.ok(html.includes(text), 'Missing ' + text);
   }
   assert.ok(html.includes('site-assets/market-instrument.svg'));
+});
+
+test('the main landing page retains the workshop and links to AI', async () => {
+  const html = await readFile(new URL('index.html', root), 'utf8');
+  for (const text of ['Ideas are only useful', 'id="workbench"', 'id="field-notes"',
+    'id="closing"', 'data-video-id=', 'Explore the AI Workshop']) assert.ok(html.includes(text), text);
+  assert.match(html, /class="button-link primary" href="\/ai\/"/);
 });
