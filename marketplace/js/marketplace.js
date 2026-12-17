@@ -20,6 +20,7 @@ const scoreText = plan => generalScore(plan) === null ? 'Unknown' : generalScore
 function sourceLink(url, label = 'Official source ↗') {
   const a = element('a', label);
   a.href = url;
+  a.target = '_blank';
   a.rel = 'noopener noreferrer';
   return a;
 }

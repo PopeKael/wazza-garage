@@ -12,7 +12,7 @@ test('public pages share the bronze emblem and link home', async () => {
     const html = await readFile(url, 'utf8');
     const brand = html.match(/<a class="brand" href="([^"]+)"><img class="brand-mark" src="([^"]+)" alt=""/);
     assert.ok(brand, page + ' has an accessible brand link');
-    assert.equal(new URL(brand[1], url).href, root.href, page + ' links home');
+    assert.equal(brand[1], '/', page + ' links home');
     assert.equal(new URL(brand[2], url).href, new URL('assets/garage-emblem.svg', root).href);
     await access(new URL(brand[2], url));
   }

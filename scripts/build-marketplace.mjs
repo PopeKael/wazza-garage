@@ -1,6 +1,6 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { generalScore, formatPrice, sortPlans, validateDataset, validateResearch, categories } from '../marketplace/js/assessment.js';
-import { readingPage } from './page-template.mjs';
+import { readingPage, externalLinkAttributes } from './page-template.mjs';
 
 const data = JSON.parse(await readFile(new URL('../marketplace/data/marketplace.v1.json', import.meta.url), 'utf8'));
 const guides = JSON.parse(await readFile(new URL('../marketplace/data/provider-guides.v1.json', import.meta.url), 'utf8'));
@@ -16,7 +16,7 @@ const rows = sortPlans(data.plans, reviews).map(p => {
     '</td><td>' + formatPrice(p) + '</td><td>' + escape(accessLabels[reviews.plans[p.id].access]) + '</td><td>' +
     (generalScore(p)?.toFixed(1) ?? 'Unknown') + '</td><td>' + p.scores.capacity + ' / 4</td><td>' +
     p.scores.breadth + ' / 3</td><td>' + p.scores.completion + ' / 3</td><td><a href="' +
-    escape(reviews.plans[p.id].sourceUrl) + '">Source</a> · ' +
+    escape(reviews.plans[p.id].sourceUrl) + '" ' + externalLinkAttributes + '>Source</a> · ' +
     escape(statusLabels[reviews.plans[p.id].status]) + '</td></tr>';
 }).join('\n');
 const path = new URL('../marketplace/index.html', import.meta.url);
@@ -32,14 +32,14 @@ const sources = data.providers.map(p => {
       '</summary><p>' + escape(r.finding) + '</p><p>Access · ' + escape(accessLabels[r.access]) +
       '</p><p>Allowance · ' + escape(r.allowance) + '</p><p>Reset · ' + escape(r.reset) +
       '</p><p>Observed monthly price · ' + (r.observedUsd === null ? 'Unconfirmed' : '$' + r.observedUsd.toFixed(2)) +
-      '</p><a href="' + escape(r.sourceUrl) + '">Official evidence ↗</a></details>';
+      '</p><a href="' + escape(r.sourceUrl) + '" ' + externalLinkAttributes + '>Official evidence ↗</a></details>';
   }).join('');
   return '<article class="panel source-card"><p class="eyebrow">' + escape(categories[p.category]) +
     '</p><h2>' + escape(p.name) + '</h2><p><strong>Focus</strong> · ' + escape(guide.focus) +
     '</p><p><strong>Also supports</strong> · ' + escape(guide.secondary.join(', ')) +
     '</p><p><strong>Audience</strong> · ' + escape(guide.audience) + '</p><p><strong>Example</strong> · ' +
     escape(guide.example) + '</p><p><strong>Upgrade</strong> · ' + escape(guide.upgrade) +
-    '</p><a href="' + escape(guide.sourceUrl) + '">Provider guide ↗</a>' + plans + '</article>';
+    '</p><a href="' + escape(guide.sourceUrl) + '" ' + externalLinkAttributes + '>Provider guide ↗</a>' + plans + '</article>';
 }).join('\n');
 const sourcePage = readingPage('Provider sources', 'Official source notes for consumer AI plans.', 'sources.html',
   '<div class="market-heading"><p class="eyebrow">Marketplace / Evidence register</p><h1>Provider sources</h1>' +
@@ -69,7 +69,7 @@ const methodPage = readingPage('Scoring methodology', 'How the AI Marketplace In
   '<a href="data/design-reference-2026-12-17.csv">Original CSV</a> · <a href="methodology.md">Markdown method</a></p></section>' +
   '<section class="panel"><h2>Propose an improvement</h2><p>Suggest a change with the plan, region, date, official source and a reproducible task. ' +
   'Include the proposed scoring rule and explain how it applies consistently.</p>' +
-  '<p><a href="https://github.com/PopeKael/wazza-garage/issues">Open the project issue tracker ↗</a></p></section>');
+  '<p><a href="https://github.com/PopeKael/wazza-garage/issues" ' + externalLinkAttributes + '>Open the project issue tracker ↗</a></p></section>');
 await writeFile(new URL('../marketplace/methodology.html', import.meta.url), methodPage);
 const previewIds = ['gemini-free', 'google-ai-plus', 'chatgpt-go', 'google-ai-pro', 'chatgpt-plus'];
 const preview = previewIds.map(id => data.plans.find(p => p.id === id));
