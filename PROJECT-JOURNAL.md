@@ -4,6 +4,13 @@ This is the public-facing record of decisions, experiments, failures, and useful
 
 Keep private credentials, personal information, unpublished material, and raw Knowledge Vault data outside this file and outside the public repository.
 
+## 2026-12-17 — Homepage social image
+
+- Released the approved Garage Alchemy graphic as a versioned 1200 × 630 PNG.
+- Updated Open Graph and Twitter Card image metadata. The homepage content and layout remain unchanged.
+- Build and 24 tests passed. Public image and homepage hashes matched the release, including unauthenticated crawler requests.
+- Release commit `b3595c8`. The private pre-release backup and rollback record were verified.
+
 ## 2026-12-17 — Connection Field release
 
 - Released the interactive Connection Field and direct links to five public project repositories.

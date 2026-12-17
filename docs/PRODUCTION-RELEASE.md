@@ -28,3 +28,14 @@ Use the recorded complete backup. Preserve a separate copy of the failed release
 - Build and 23 tests passed. All 49 public files matched the release manifest.
 - The three HTTPS routes returned 200 with matching HTML. Field interaction, project links, community branding and private-path protection were checked.
 - The private backup record is `20261217-193148-connection-field` under the established Garage release-backup directory. It contains the complete pre-release copy, both manifests and the detailed rollback record.
+
+
+## 2026-12-17 — Homepage social image
+
+- Released commit `b3595c856be368669c44b017369d253879788874`.
+- Added the 1200 × 630 PNG at `/assets/garage-alchemy-social-v1.png` and updated homepage social metadata.
+- Build and all 24 regression tests passed. All 50 release files matched the SHA-256 manifest.
+- Public homepage and image returned HTTP 200. Browser, Twitterbot and Facebook crawler requests returned the matching PNG with the correct MIME type and dimensions.
+- Verified the remaining production files were unchanged. No container configuration or services were modified.
+- The verified private backup and rollback record are under `20261217-200232-social-image` in the Garage release-backup directory.
+- To roll back, restore `index.html` from the backup and remove the new image after checking its release hash.
