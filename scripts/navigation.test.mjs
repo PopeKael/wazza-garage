@@ -28,3 +28,14 @@ test('public pages and shared templates follow navigation rules', async () => {
   checkLinks(pageHeader('../', 'marketplace'), 'header template');
   checkLinks(pageFooter('../'), 'footer template');
 });
+
+test('the homepage links to the current Discord community name', async () => {
+  const html = await readFile(new URL('index.html', root), 'utf8');
+  const link = [...html.matchAll(/<a\b[\s\S]*?<\/a>/gi)]
+    .map(match => match[0])
+    .find(tag => tag.includes('class="directory-link"') && tag.includes('https://discord.gg/PFENZwaqZy'));
+  assert.ok(link);
+  assert.ok(link.includes("Wazza's Garage"));
+  assert.ok(!link.includes('KLF Discord'));
+  assert.ok(link.includes('target="_blank"') && link.includes('rel="noopener noreferrer"'));
+});
