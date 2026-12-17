@@ -1,11 +1,11 @@
 .market-heading{padding:56px 0 28px;max-width:850px}
 .market-heading h1{margin:.15em 0}
 .notice{border-left:3px solid var(--gold);background:#2b261feF;padding:14px 18px;color:#ead9bd;line-height:1.5}
-.panel{background:linear-gradient(145deg,#24292cF5,#1a1e21F7);border:1px solid #494640;border-radius:14px;padding:clamp(18px,3vw,38px);margin-bottom:24px;box-shadow:inset 0 1px #ffffff0a,0 10px 32px #0002}
+.panel{background:var(--panel-fill);border:1px solid var(--panel-border);border-radius:var(--panel-radius);padding:clamp(18px,3vw,38px);margin-bottom:24px;box-shadow:var(--panel-shadow)}
 .section-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .panel h2{font-size:clamp(1.7rem,3vw,2.5rem);letter-spacing:-.045em;margin:4px 0 16px}
 .view-switch,.chart-nav,.legend{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-button,select,input{font:inherit;color:var(--text);background:#191d20;border:1px solid #555657;border-radius:6px;padding:10px 13px}
+button,select,input{font:inherit;color:var(--text);background:#191d20;border:1px solid var(--panel-border);border-radius:7px;padding:10px 13px}
 button{cursor:pointer}
 button:hover,button[aria-pressed="true"]{border-color:var(--gold);color:var(--gold)}
 .filters{display:grid;grid-template-columns:2fr 1.2fr 1.2fr 1fr;gap:14px;margin:14px 0 24px}
@@ -35,7 +35,7 @@ label input,label select{width:100%;min-width:0;color:var(--text)}
 .legend{font-size:.82rem;color:var(--muted);margin:14px 0}
 .legend span{display:flex;align-items:center;gap:6px}
 .swatch{display:inline-block;width:18px;height:15px;border:1px solid #a18a6d;border-radius:2px}
-.detail,.compare-card,.specialist-card{border:1px solid #4a4944;background:linear-gradient(140deg,#252a2d,#191d20);border-radius:10px;padding:18px}
+.detail,.compare-card,.specialist-card{border:1px solid var(--panel-border);background:var(--panel-fill);border-radius:var(--panel-radius);padding:18px;box-shadow:inset 0 1px #ffffff0a}
 .detail-content h3,.specialist-card h3{margin:6px 0 10px;font-size:1.25rem}
 .detail-content p,.specialist-card p{line-height:1.45;margin:8px 0}
 .detail-content button{display:block;margin-top:14px}
