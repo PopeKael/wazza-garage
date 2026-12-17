@@ -47,3 +47,11 @@ Website source code is released under the [MIT License](LICENSE). Written conten
 ## Community
 
 Join [Wazza’s Garage on Discord](https://discord.gg/PFENZwaqZy) or visit [Garage Alchemy on YouTube](https://www.youtube.com/@pope_kael).
+
+## Help and community
+
+Please [open an Issue](https://github.com/PopeKael/wazza-garage/issues) to report a website problem or suggest a practical workshop improvement. Include the page URL, browser and reproduction steps. Do not submit private information or credentials.
+
+Optional workshop support is available through [Buy Me a Coffee](https://buymeacoffee.com/warrengerdes) and [Patreon](https://www.patreon.com/c/chanyawazza).
+
+Explore [Wazza’s QCam](https://github.com/PopeKael/wazzas-qcam), a free Android teleprompter and camera app, or [download version 1.0.0](https://github.com/PopeKael/wazzas-qcam/releases/tag/v1.0.0).
