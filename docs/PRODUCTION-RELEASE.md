@@ -19,3 +19,12 @@ Verify the public file hashes against the release manifest. Check HTTPS for the 
 ## Roll back
 
 Use the recorded complete backup. Preserve a separate copy of the failed release first. Restore the original production files and private directories from the backup, removing only files introduced by the failed release after checking the manifest. Verify restored hashes and HTTPS responses. Retain both backups and record the incident. The existing container configuration remains unchanged.
+
+## 2026-12-17 — Connection Field
+
+- Approved development commit `db7a4e6`
+- Released main commit `d75e5877c902c387bd5dd8a7fbe349c51465c4e1`
+- Previous production commit `55cd6b9980d3325919524cc47b8affe323d7144e`
+- Build and 23 tests passed. All 49 public files matched the release manifest.
+- The three HTTPS routes returned 200 with matching HTML. Field interaction, project links, community branding and private-path protection were checked.
+- The private backup record is `20261217-193148-connection-field` under the established Garage release-backup directory. It contains the complete pre-release copy, both manifests and the detailed rollback record.
