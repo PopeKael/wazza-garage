@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Garage Alchemy</title>
+  <defs>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f4ca88"/>
+      <stop offset=".48" stop-color="#d69a55"/>
+      <stop offset="1" stop-color="#956034"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="#171a1c" stroke="#8c623b" stroke-width="2"/>
+  <path d="M8 29 32 10l24 19v27H8Z" fill="url(#bronze)"/>
+  <path d="m13 29 19-15 19 15" fill="none" stroke="#ffe0aa" stroke-width="1.2" opacity=".8"/>
+  <circle cx="32" cy="23" r="4" fill="#202326" stroke="#f0bc78" stroke-width="1.2"/>
+  <path d="M15 32h34v24H15z" fill="#202326"/>
+  <path d="M18 37h28M18 43h28M18 49h28" fill="none" stroke="url(#bronze)" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
