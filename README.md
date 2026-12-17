@@ -1,49 +1,44 @@
 # Garage Alchemy
 
-Garage Alchemy is a practical workshop for testing useful ideas, everyday AI, automation, local hardware, and human–AI collaboration.
+Exploring artificial intelligence, one practical question at a time.
 
-> Take AI into the garage and see if it actually works.
+**No smoke. No mirrors.**
 
-## Live site
+Garage Alchemy is a practical workshop for exploring AI, automation and human–AI collaboration. The website uses static HTML, CSS, JavaScript and JSON.
 
-https://garage.dia.net.au/
+## Local review
 
-## What is here
-
-- `index.html` — the current static site
-- `style.css` — site styling and responsive layout
-- `assets/` — public branding and social preview assets
-- `images/` — workshop and project imagery used by the site
-- `compose.yaml` — a small Apache container for local preview
-- `GARAGE-ALCHEMY-HANDOVER.md` — detailed project handover and maintenance notes
-- `PROJECT-JOURNAL.md` — decisions, experiments, and lessons worth carrying into future episodes
-
-## Run locally
-
-With Docker Desktop running:
+With Node.js and Python available:
 
 ```powershell
-docker compose up -d
+npm test
+npm run build
+npm run preview
 ```
 
-Then open http://localhost:8085/.
+Open [the local homepage](http://127.0.0.1:8086/) or [the responsive review workspace](http://127.0.0.1:8086/docs/phase-01b-preview.html). The marketplace is at [the local index](http://127.0.0.1:8086/marketplace/). No package installation is required.
 
-To stop the preview:
+## Structure
 
-```powershell
-docker compose down
-```
+- `index.html` — redesigned homepage
+- `site-assets/` — shared styling and the data-driven instrument illustration
+- `marketplace/` — interactive index, versioned data, methodology and source notes
+- `workshop-archive.html` and `style.css` — previous homepage and its styling
+- `assets/` and `images/` — existing brand and workshop imagery
+- `scripts/` — local validation and static page generation
+- `docs/PHASE-01B-REVIEW.md` — review brief, deployment guidance and limitations
+- `compose.yaml` — existing Apache preview configuration
 
 ## Project status
 
-This is an active, deliberately practical project. The site is maintained incrementally as the Garage Alchemy workflow develops.
+Phase 01B is a local review prototype. The supplied marketplace scores and prices remain provisional. Provider source notes record initial checks and outstanding verification. Publication is pending review.
 
-## Licence and asset note
+The original handover and journal remain available in the repository as historical records. The public site and RUN environment have not been changed by Phase 01B.
 
-The website source code is released under the MIT License; see [`LICENSE`](LICENSE).
+## Licence
 
-The written content, brand identity, and visual assets may have separate copyright or usage terms. Do not assume that an image or third-party asset is reusable merely because it appears in this repository. Where an asset has a separate licence or attribution requirement, that information should be recorded alongside the asset.
+Website source code is released under the [MIT License](LICENSE). Written content, branding and visual assets may have separate usage terms.
 
-## Contributing
+## Community
 
-Useful experiments, corrections, and improvements are welcome. Please explain what was tested, what happened, and any limitations discovered.
+Join [Wazza’s Garage on Discord](https://discord.gg/PFENZwaqZy) or visit [Garage Alchemy on YouTube](https://www.youtube.com/@pope_kael).

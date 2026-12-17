@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 390" role="img" aria-labelledby="title desc">
+<title id="title">Marketplace price and usefulness instrument</title>
+<desc id="desc">An illustrative chart of five reference plans, with price increasing from left to right and usefulness shown by bar height.</desc>
+<defs>
+  <linearGradient id="back" x2="1" y2="1"><stop stop-color="#26282a"/><stop offset="1" stop-color="#151719"/></linearGradient>
+  <linearGradient id="face" x2="1" y2="0"><stop stop-color="#8a5327"/><stop offset=".48" stop-color="#e6a958"/><stop offset="1" stop-color="#b77636"/></linearGradient>
+  <linearGradient id="steel" x2="1" y2="0"><stop stop-color="#545a60"/><stop offset=".5" stop-color="#a0a5a7"/><stop offset="1" stop-color="#676d73"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#bdb7a8" stroke-opacity=".09"/></pattern>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V8" stroke="#30271d" stroke-opacity=".5" stroke-width="3"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="640" height="390" fill="url(#back)"/><rect width="640" height="390" fill="url(#grid)"/>
+<ellipse cx="365" cy="305" rx="195" ry="25" fill="#d99b4f" opacity=".14" filter="url(#glow)"/>
+<g fill="none" stroke="#a6a19a" stroke-opacity=".37" stroke-width="1">
+ <path d="M72 290V55M72 290H573M72 243H573M72 196H573M72 149H573M72 102H573M72 55H573" stroke-dasharray="3 5"/>
+ <path d="M72 290L110 270H592L554 290Z" fill="#36332d" fill-opacity=".8"/>
+ <path d="M72 290H554V300H72Z" fill="#252729"/><path d="M554 290L592 270V280L554 300Z" fill="#3a3732"/>
+</g>
+<g font-family="Consolas,monospace" font-size="11" fill="#c3b8a5" text-anchor="end">
+ <text x="61" y="59">10</text><text x="61" y="106">8</text><text x="61" y="153">6</text><text x="61" y="200">4</text><text x="61" y="247">2</text><text x="61" y="294">0</text>
+</g>
+<!-- PREVIEW_START -->
+<g stroke="#edb66f" stroke-width="1"><path d="M105 290V160.75H156V290Z" fill="url(#steel)"/><path d="M105 160.75l14 -8h51l-14 8Z" fill="#a5aaac"/><path d="M156 160.75l14 -8V282l-14 8Z" fill="#51565c"/><path d="M105 160.75h51V290h-51Z" fill="url(#hatch)"/><text x="131" y="147.75" stroke="none" fill="#f5e2c5" font-family="Consolas,monospace" text-anchor="middle" font-size="12">5.5</text><text x="131" y="321" stroke="none" fill="#f5e2c5" font-family="Consolas,monospace" text-anchor="middle" font-size="10">Gemini Free</text><text x="131" y="337" stroke="none" fill="#f5e2c5" font-family="Consolas,monospace" text-anchor="middle" font-size="10">Free</text>
+<path d="M197 290V137.25H248V290Z" fill="url(#face)"/><path d="M197 137.25l14 -8h51l-14 8Z" fill="#edbd7d"/><path d="M248 137.25l14 -8V282l-14 8Z" fill="#754b29"/><text x="223" y="124.25" stroke="none" fill="#f5e2c5" font-family="Consolas,monospace" text-anchor="middle" font-size="12">6.5</text><text x="223" y="321" stroke="none" fill="#f5e2c5" font-family="Consolas,monospace" text-anchor="middle" font-size="10">Google AI Plus</text><text x="223" y="337" stroke="none" fill="#f5e2c5" font-family="Consolas,monospace" text-anchor="middle" font-size="10">$4.99</text>
+<path d="M289 290V158.4H340V290Z" fill="url(#face)"/><path d="M289 158.4l14 -8h51l-14 8Z" fill="#edbd7d"/><path d="M340 158.4l14 -8V282l-14 8Z" fill="#754b29"/><text x="315" y="145.4" stroke="none" fill="#f5e2c5" font-family="Consolas,monospace" text-anchor="middle" font-size="12">5.6</text><text x="315" y="321" stroke="none" fill="#f5e2c5" font-family="Consolas,monospace" text-anchor="middle" font-size="10">ChatGPT Go</text><text x="315" y="337" stroke="none" fill="#f5e2c5" font-family="Consolas,monospace" text-anchor="middle" font-size="10">$8</text>
+<path d="M381 290V71.44999999999999H432V290Z" fill="url(#face)"/><path d="M381 71.44999999999999l14 -8h51l-14 8Z" fill="#edbd7d"/><path d="M432 71.44999999999999l14 -8V282l-14 8Z" fill="#754b29"/><text x="407" y="58.44999999999999" stroke="none" fill="#f5e2c5" font-family="Consolas,monospace" text-anchor="middle" font-size="12">9.3</text><text x="407" y="321" stroke="none" fill="#f5e2c5" font-family="Consolas,monospace" text-anchor="middle" font-size="10">Google AI Pro</text><text x="407" y="337" stroke="none" fill="#f5e2c5" font-family="Consolas,monospace" text-anchor="middle" font-size="10">$19.99</text>
+<path d="M473 290V90.25H524V290Z" fill="url(#face)"/><path d="M473 90.25l14 -8h51l-14 8Z" fill="#edbd7d"/><path d="M524 90.25l14 -8V282l-14 8Z" fill="#754b29"/><text x="499" y="77.25" stroke="none" fill="#f5e2c5" font-family="Consolas,monospace" text-anchor="middle" font-size="12">8.5</text><text x="499" y="321" stroke="none" fill="#f5e2c5" font-family="Consolas,monospace" text-anchor="middle" font-size="10">ChatGPT Plus</text><text x="499" y="337" stroke="none" fill="#f5e2c5" font-family="Consolas,monospace" text-anchor="middle" font-size="10">$20</text></g><text x="315" y="362" fill="#c6b9a3" font-family="Consolas,monospace" font-size="11" text-anchor="middle" letter-spacing="2">MONTHLY PRICE / USD →</text>
+<!-- PREVIEW_END -->
+<g stroke="#c8a16c" fill="none" opacity=".7"><path d="M17 19h14m-7-7v14M609 19h14m-7-7v14M17 370h14m-7-7v14M609 370h14m-7-7v14"/></g>
+</svg>
