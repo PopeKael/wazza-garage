@@ -23,6 +23,54 @@ export function generalScore(plan) {
   return Math.round((capacity + breadth + completion) * 100) / 100;
 }
 
+export const scoreParts = [
+  { key: 'capacity', label: 'Capacity', max: 4 },
+  { key: 'breadth', label: 'Breadth', max: 3 },
+  { key: 'completion', label: 'Task completion', max: 3 }
+];
+
+export function stackSegments(plan) {
+  if (generalScore(plan) === null) return [];
+  let bottom = 0;
+  return scoreParts.map(({ key }) => {
+    const value = plan.scores[key];
+    const segment = { key, bottom: bottom * 10, height: value * 10 };
+    bottom += value;
+    return segment;
+  });
+}
+
+export function popupPosition(anchor, popup, viewport, gap = 10) {
+  const clamp = (value, max) => Math.max(gap, Math.min(value, Math.max(gap, max - gap)));
+  const x = clamp(anchor.left + anchor.width / 2 - popup.width / 2, viewport.width - popup.width);
+  let y;
+  if (anchor.top - popup.height - gap >= gap) y = anchor.top - popup.height - gap;
+  else if (anchor.bottom + popup.height + gap <= viewport.height - gap) y = anchor.bottom + gap;
+  else y = clamp(anchor.top + anchor.height / 2 - popup.height / 2, viewport.height - popup.height);
+  return { x, y };
+}
+
+export function validateResearch(data, guides, reviews) {
+  const errors = [];
+  if (!guides.schemaVersion || !reviews.schemaVersion) errors.push('Missing research version');
+  for (const provider of data.providers) {
+    const guide = guides.providers[provider.id];
+    if (!guide || !guide.focus || !guide.secondary?.length || !guide.audience ||
+        !guide.example || !guide.upgrade || !/^https:\/\//.test(guide.sourceUrl)) {
+      errors.push('Incomplete provider guide: ' + provider.id);
+    }
+  }
+  for (const plan of data.plans) {
+    const review = reviews.plans[plan.id];
+    if (!review || !['matched','partial','conflict','legacy'].includes(review.status) ||
+        !['recurring-free','one-time','legacy','paid','unconfirmed'].includes(review.access) ||
+        !review.allowance || !review.reset || !review.finding || !/^https:\/\//.test(review.sourceUrl)) {
+      errors.push('Incomplete plan review: ' + plan.id);
+    }
+  }
+  return errors;
+}
+
 export function formatPrice(plan) {
   return new Intl.NumberFormat('en-US', {
     style: 'currency', currency: plan.price.currency,
@@ -30,24 +78,27 @@ export function formatPrice(plan) {
   }).format(plan.price.amount);
 }
 
-export function sortPlans(plans) {
+export function sortPlans(plans, reviews) {
   const accessOrder = { free: 0, trial: 1, legacy: 1, subscription: 2 };
+  const reviewedOrder = { 'recurring-free': 0, 'one-time': 1, legacy: 1, unconfirmed: 1, paid: 2 };
+  const rank = plan => reviews ? reviewedOrder[reviews.plans[plan.id]?.access] ?? 3 : accessOrder[plan.accessType] ?? 3;
   return [...plans].sort((a, b) =>
     a.price.amount - b.price.amount ||
-    (accessOrder[a.accessType] ?? 3) - (accessOrder[b.accessType] ?? 3) ||
+    rank(a) - rank(b) ||
     (generalScore(a) ?? -1) - (generalScore(b) ?? -1) ||
     a.name.localeCompare(b.name));
 }
 
-export function filterPlans(plans, providers, { category = 'all', budget = Infinity, query = '', access = 'all' } = {}) {
+export function filterPlans(plans, providers, { category = 'all', budget = Infinity, query = '', access = 'all', reviews } = {}) {
   const needle = query.trim().toLowerCase();
   return sortPlans(plans.filter(plan => {
     const provider = providers.find(p => p.id === plan.providerId);
+    const accessType = reviews?.plans[plan.id]?.access ?? plan.accessType;
     return provider && (category === 'all' || provider.category === category) &&
       plan.price.amount <= budget &&
-      (access === 'all' || plan.accessType === access) &&
+      (access === 'all' || accessType === access) &&
       (!needle || [plan.name, provider.name, provider.capability, categories[provider.category]].join(' ').toLowerCase().includes(needle));
-  }));
+  }), reviews);
 }
 
 export function validateDataset(data) {

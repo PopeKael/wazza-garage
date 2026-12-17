@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "1.1.0",
   "methodologyVersion": "1.0.0",
   "referenceDate": "2026-12-17",
   "publishedAt": null,
@@ -12,12 +12,6 @@
       "category": "general",
       "sourceUrl": "https://chatgpt.com/pricing",
       "capability": "Writing, research and file analysis",
-      "sourceReview": {
-        "date": "2026-12-17",
-        "note": "Go $8 and Plus $20 match OpenAI’s US announcement. Regional prices vary.",
-        "status": "matches",
-        "evidenceUrl": "https://openai.com/index/introducing-chatgpt-go/"
-      },
       "regionalAvailability": "Unverified",
       "limitations": "Usage limits vary by plan and feature. Exact allowances are unverified."
     },
@@ -27,12 +21,6 @@
       "category": "general",
       "sourceUrl": "https://one.google.com/intl/en_us/about/explore/for-creative-pros/",
       "capability": "Multimodal assistance and research",
-      "sourceReview": {
-        "date": "2026-12-17",
-        "note": "Google lists AI Plus and Pro. Exact local monthly prices and entitlements need confirmation.",
-        "status": "review",
-        "evidenceUrl": "https://one.google.com/intl/en_us/about/explore/for-creative-pros/"
-      },
       "regionalAvailability": "Unverified",
       "limitations": "Regional eligibility and exact feature limits require confirmation."
     },
@@ -42,12 +30,6 @@
       "category": "productivity",
       "sourceUrl": "https://www.microsoft.com/en/copilot/pricing/individuals",
       "capability": "Office documents and Copilot assistance",
-      "sourceReview": {
-        "date": "2026-12-17",
-        "note": "Microsoft’s US monthly page lists Personal $8.49 and Family $10.49, differing from the reference. AI benefits are for the account holder.",
-        "status": "review",
-        "evidenceUrl": "https://www.microsoft.com/en/copilot/pricing/individuals"
-      },
       "regionalAvailability": "Unverified",
       "limitations": "AI benefits apply to the subscription owner. App eligibility and limits vary."
     },
@@ -57,12 +39,6 @@
       "category": "research",
       "sourceUrl": "https://www.perplexity.ai/pro",
       "capability": "Web research with linked sources",
-      "sourceReview": {
-        "date": "2026-12-17",
-        "note": "Provider lists Pro at $20/month. Limits and region require confirmation.",
-        "status": "matches",
-        "evidenceUrl": "https://www.perplexity.ai/enterprise/pricing"
-      },
       "regionalAvailability": "Unverified",
       "limitations": "Research and model usage limits vary. Exact allowances are unverified."
     },
@@ -72,12 +48,6 @@
       "category": "general",
       "sourceUrl": "https://claude.com/pricing",
       "capability": "Writing, analysis and coding",
-      "sourceReview": {
-        "date": "2026-12-17",
-        "note": "US monthly Pro is listed at $20. Usage limits vary.",
-        "status": "matches",
-        "evidenceUrl": "https://claude.com/pricing"
-      },
       "regionalAvailability": "Unverified",
       "limitations": "Usage windows and limits vary with the task and plan."
     },
@@ -87,12 +57,6 @@
       "category": "general",
       "sourceUrl": "https://chat.deepseek.com/",
       "capability": "Conversational assistance and reasoning",
-      "sourceReview": {
-        "date": "2026-12-17",
-        "note": "Provider advertises a free app. Regional access and limits remain unverified.",
-        "status": "review",
-        "evidenceUrl": "https://www.deepseek.com/news/deepseek-app/"
-      },
       "regionalAvailability": "Unverified",
       "limitations": "Regional availability and service limits are unverified."
     },
@@ -102,12 +66,6 @@
       "category": "general",
       "sourceUrl": "https://qwen.ai/",
       "capability": "Chat, research and creative tools",
-      "sourceReview": {
-        "date": "2026-12-17",
-        "note": "Provider describes free access. Availability and limits remain unverified.",
-        "status": "review",
-        "evidenceUrl": "https://qwen.ai/"
-      },
       "regionalAvailability": "Unverified",
       "limitations": "Feature availability and usage limits are unverified."
     },
@@ -117,12 +75,6 @@
       "category": "general",
       "sourceUrl": "https://x.ai/pricing",
       "capability": "Chat and web or X search",
-      "sourceReview": {
-        "date": "2026-12-17",
-        "note": "Current provider page uses SuperGrok naming and $30 pricing. Reference Plus and Premium labels need verification.",
-        "status": "review",
-        "evidenceUrl": "https://x.ai/pricing"
-      },
       "regionalAvailability": "Unverified",
       "limitations": "Plan names and access channels vary. Reference tiers need confirmation."
     },
@@ -132,12 +84,6 @@
       "category": "general",
       "sourceUrl": "https://agent.minimax.io/?open_pricing=1",
       "capability": "Multimodal chat and coding",
-      "sourceReview": {
-        "date": "2026-12-17",
-        "note": "MiniMax Code lists Go at $22. The reference Free tier and product mapping need confirmation.",
-        "status": "review",
-        "evidenceUrl": "https://agent.minimax.io/?open_pricing=1"
-      },
       "regionalAvailability": "Unverified",
       "limitations": "The mapping between chat and coding subscriptions needs confirmation."
     },
@@ -147,12 +93,6 @@
       "category": "coding",
       "sourceUrl": "https://zcode.z.ai/en",
       "capability": "Coding assistance",
-      "sourceReview": {
-        "date": "2026-12-17",
-        "note": "GLM Coding Plan Lite shows $18 before a displayed discount. Reference Free plan needs confirmation.",
-        "status": "review",
-        "evidenceUrl": "https://zcode.z.ai/en"
-      },
       "regionalAvailability": "Unverified",
       "limitations": "Coding credits and eligible tools depend on the plan."
     },
@@ -162,12 +102,6 @@
       "category": "coding",
       "sourceUrl": "https://mistral.ai/pricing/",
       "capability": "Coding and agent workflows",
-      "sourceReview": {
-        "date": "2026-12-17",
-        "note": "Vibe pricing lists Free and Pro $14.99. Eligibility and limits require confirmation.",
-        "status": "review",
-        "evidenceUrl": "https://mistral.ai/pricing/"
-      },
       "regionalAvailability": "Unverified",
       "limitations": "Vibe usage limits and supported workflows depend on the plan."
     },
@@ -177,12 +111,6 @@
       "category": "coding",
       "sourceUrl": "https://github.com/features/copilot/plans",
       "capability": "Coding assistance in editors",
-      "sourceReview": {
-        "date": "2026-12-17",
-        "note": "Free and Pro $10 base price listed. Additional credits may incur charges.",
-        "status": "matches",
-        "evidenceUrl": "https://github.com/features/copilot/plans"
-      },
       "regionalAvailability": "Unverified",
       "limitations": "Editor access and included credits vary. Extra credits may incur charges."
     },
@@ -192,12 +120,6 @@
       "category": "music",
       "sourceUrl": "https://suno.com/pricing",
       "capability": "Song generation",
-      "sourceReview": {
-        "date": "2026-12-17",
-        "note": "Free and Pro $10 monthly listed. Commercial use depends on plan and terms.",
-        "status": "matches",
-        "evidenceUrl": "https://suno.com/pricing"
-      },
       "regionalAvailability": "Unverified",
       "limitations": "Commercial use depends on the paid plan and current terms."
     },
@@ -207,12 +129,6 @@
       "category": "audio",
       "sourceUrl": "https://elevenlabs.io/pricing",
       "capability": "Speech synthesis and audio tools",
-      "sourceReview": {
-        "date": "2026-12-17",
-        "note": "Starter lists $6 monthly; Creator reference price needs confirmation.",
-        "status": "review",
-        "evidenceUrl": "https://elevenlabs.io/pricing"
-      },
       "regionalAvailability": "Unverified",
       "limitations": "Credits and commercial rights vary by plan."
     },
@@ -222,12 +138,6 @@
       "category": "image",
       "sourceUrl": "https://leonardo.ai/pricing",
       "capability": "Image generation and editing",
-      "sourceReview": {
-        "date": "2026-12-17",
-        "note": "Free and Essential $12 monthly appear on the pricing page.",
-        "status": "matches",
-        "evidenceUrl": "https://leonardo.ai/pricing"
-      },
       "regionalAvailability": "Unverified",
       "limitations": "Token allowances and privacy options vary by plan."
     },
@@ -237,12 +147,6 @@
       "category": "image",
       "sourceUrl": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
       "capability": "Image generation",
-      "sourceReview": {
-        "date": "2026-12-17",
-        "note": "Basic is listed at $10 monthly. Privacy options depend on tier.",
-        "status": "matches",
-        "evidenceUrl": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans"
-      },
       "regionalAvailability": "Unverified",
       "limitations": "Private generation is limited to eligible tiers."
     },
@@ -252,12 +156,6 @@
       "category": "image",
       "sourceUrl": "https://www.adobe.com/products/firefly/plans.html?locale=en-US",
       "capability": "Generative image and creative editing",
-      "sourceReview": {
-        "date": "2026-12-17",
-        "note": "US page lists Free, Standard $9.99 and Pro $19.99. Credits and promotions can change.",
-        "status": "matches",
-        "evidenceUrl": "https://www.adobe.com/products/firefly/plans.html?locale=en-US"
-      },
       "regionalAvailability": "Unverified",
       "limitations": "Credits and model access vary by plan and may change with promotions."
     },
@@ -267,12 +165,6 @@
       "category": "image",
       "sourceUrl": "https://docs.ideogram.ai/plans-and-billing/available-plans",
       "capability": "Images and typography",
-      "sourceReview": {
-        "date": "2026-12-17",
-        "note": "Plus is $20 monthly. New accounts may have browsing access only. Legacy Free is account-dependent.",
-        "status": "review",
-        "evidenceUrl": "https://docs.ideogram.ai/plans-and-billing/available-plans"
-      },
       "regionalAvailability": "Unverified",
       "limitations": "New accounts may have browsing access only. Legacy free access is account-dependent."
     },
@@ -282,12 +174,6 @@
       "category": "design",
       "sourceUrl": "https://www.canva.com/pricing/",
       "capability": "Visual design and presentations",
-      "sourceReview": {
-        "date": "2026-12-17",
-        "note": "US pricing page displays Pro at $18/month. Reference $15 needs verification.",
-        "status": "review",
-        "evidenceUrl": "https://www.canva.com/pricing/"
-      },
       "regionalAvailability": "Unverified",
       "limitations": "Reference price differs from the US page reviewed. Check local billing."
     },
@@ -297,12 +183,6 @@
       "category": "video",
       "sourceUrl": "https://help.runwayml.com/hc/en-us/articles/50404627334547-Free-plan-details",
       "capability": "Video generation and editing",
-      "sourceReview": {
-        "date": "2026-12-17",
-        "note": "Free credits are a one-time allocation. Standard $15 appears on the subscription page.",
-        "status": "review",
-        "evidenceUrl": "https://app.runwayml.com/home?plan=standard"
-      },
       "regionalAvailability": "Unverified",
       "limitations": "Free credits are one-time and do not renew."
     },
@@ -312,12 +192,6 @@
       "category": "video",
       "sourceUrl": "https://pixverse.ai/en/ai-info-page",
       "capability": "Video generation",
-      "sourceReview": {
-        "date": "2026-12-17",
-        "note": "US monthly Standard $10 listed. Free access and credits can vary.",
-        "status": "matches",
-        "evidenceUrl": "https://app.pixverse.ai/subscribe"
-      },
       "regionalAvailability": "Unverified",
       "limitations": "Credit allowances and billing cadence vary by plan."
     },
@@ -327,12 +201,6 @@
       "category": "general",
       "sourceUrl": "https://poe.com/subscription_plans",
       "capability": "Access to multiple chat models",
-      "sourceReview": {
-        "date": "2026-12-17",
-        "note": "Free access is shown. Points and regional subscription prices vary.",
-        "status": "review",
-        "evidenceUrl": "https://poe.com/subscription_plans"
-      },
       "regionalAvailability": "Unverified",
       "limitations": "Model access uses points and local subscription prices can vary."
     }
@@ -358,12 +226,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -397,12 +259,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "price-and-name-source-match",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -436,12 +292,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "price-and-name-source-match",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -475,12 +325,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -514,12 +358,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -553,12 +391,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -592,12 +424,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -631,12 +457,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -670,12 +490,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -709,12 +523,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -748,12 +556,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -787,12 +589,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "price-and-name-source-match",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -826,12 +622,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -865,12 +655,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "price-and-name-source-match",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -904,12 +688,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -943,12 +721,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -982,12 +754,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -1021,12 +787,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -1060,12 +820,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -1099,12 +853,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -1138,12 +886,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "price-and-name-source-match",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -1177,12 +919,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -1216,12 +952,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -1255,12 +985,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -1294,12 +1018,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "price-and-name-source-match",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -1333,12 +1051,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -1372,12 +1084,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "price-and-name-source-match",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -1411,12 +1117,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -1450,12 +1150,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "price-and-name-source-match",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -1489,12 +1183,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -1528,12 +1216,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "price-and-name-source-match",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -1567,12 +1249,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -1606,12 +1282,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -1645,12 +1315,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "price-and-name-source-match",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -1684,12 +1348,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "price-and-name-source-match",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -1723,12 +1381,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -1762,12 +1414,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "price-and-name-source-match",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -1801,12 +1447,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "price-and-name-source-match",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -1840,12 +1480,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -1879,12 +1513,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "price-and-name-source-match",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -1918,12 +1546,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -1957,12 +1579,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -1996,12 +1612,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -2035,12 +1645,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "price-and-name-source-match",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -2074,12 +1678,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -2113,12 +1711,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "price-and-name-source-match",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -2152,12 +1744,6 @@
       "productivity": null,
       "value": null,
       "verification": "provisional",
-      "sourceReview": {
-        "status": "needs-plan-verification",
-        "date": "2026-12-17",
-        "region": "US reference where stated",
-        "entitlements": "unverified"
-      },
       "assessment": {
         "date": "2026-12-17",
         "methodologyVersion": "1.0.0",
@@ -2171,5 +1757,9 @@
       "allowances": null,
       "restrictions": null
     }
-  ]
+  ],
+  "researchFiles": {
+    "providerGuides": "provider-guides.v1.json",
+    "planReviews": "plan-reviews.v1.json"
+  }
 }

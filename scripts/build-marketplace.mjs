@@ -1,42 +1,76 @@
 import { readFile, writeFile } from 'node:fs/promises';
-import { generalScore, formatPrice, sortPlans, validateDataset, categories } from '../marketplace/js/assessment.js';
+import { generalScore, formatPrice, sortPlans, validateDataset, validateResearch, categories } from '../marketplace/js/assessment.js';
+import { readingPage } from './page-template.mjs';
 
 const data = JSON.parse(await readFile(new URL('../marketplace/data/marketplace.v1.json', import.meta.url), 'utf8'));
-const errors = validateDataset(data);
+const guides = JSON.parse(await readFile(new URL('../marketplace/data/provider-guides.v1.json', import.meta.url), 'utf8'));
+const reviews = JSON.parse(await readFile(new URL('../marketplace/data/plan-reviews.v1.json', import.meta.url), 'utf8'));
+const errors = [...validateDataset(data), ...validateResearch(data, guides, reviews)];
 if (errors.length) throw new Error(errors.join('\n'));
 const escape = value => String(value).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const rows = sortPlans(data.plans).map(p => {
+const accessLabels = { 'recurring-free':'Recurring free', 'one-time':'One-time access', legacy:'Legacy', paid:'Paid', unconfirmed:'Unconfirmed' };
+const statusLabels = { matched:'Price matched', partial:'Partial verification', conflict:'Reference differs', legacy:'Legacy access' };
+const rows = sortPlans(data.plans, reviews).map(p => {
   const provider = data.providers.find(x => x.id === p.providerId);
   return '<tr><th scope="row">' + escape(p.name) + '</th><td>' + escape(categories[provider.category]) +
-    '</td><td>' + formatPrice(p) + '</td><td>' + escape(p.accessType) + '</td><td>' +
+    '</td><td>' + formatPrice(p) + '</td><td>' + escape(accessLabels[reviews.plans[p.id].access]) + '</td><td>' +
     (generalScore(p)?.toFixed(1) ?? 'Unknown') + '</td><td>' + p.scores.capacity + ' / 4</td><td>' +
     p.scores.breadth + ' / 3</td><td>' + p.scores.completion + ' / 3</td><td><a href="' +
-    escape(provider.sourceReview.evidenceUrl || provider.sourceUrl) + '">Source</a> · ' +
-    (p.sourceReview?.status === 'price-and-name-source-match' ? 'Name / price matched' : 'Needs verification') + '</td></tr>';
+    escape(reviews.plans[p.id].sourceUrl) + '">Source</a> · ' +
+    escape(statusLabels[reviews.plans[p.id].status]) + '</td></tr>';
 }).join('\n');
 const path = new URL('../marketplace/index.html', import.meta.url);
 const html = await readFile(path, 'utf8');
 const marker = /<!-- DATA_ROWS_START -->[\s\S]*?<!-- DATA_ROWS_END -->/;
 if (!marker.test(html)) throw new Error('Missing table markers');
 await writeFile(path, html.replace(marker, '<!-- DATA_ROWS_START -->\n' + rows + '\n<!-- DATA_ROWS_END -->'));
-const sources = data.providers.map(p => '<article class="compare-card"><h2>' + escape(p.name) +
-  '</h2><p>' + escape(categories[p.category]) + ' · Source review ' + escape(p.sourceReview.date) +
-  '</p><p>' + escape(p.sourceReview.note) + '</p><p>' + escape(p.limitations) +
-  '</p><p>Regional availability and complete entitlements remain unverified.</p><a href="' +
-  escape(p.sourceReview.evidenceUrl || p.sourceUrl) + '">Official evidence ↗</a> · <a href="' +
-  escape(p.sourceUrl) + '">Provider page ↗</a></article>').join('\n');
-const sourcePage = '<!doctype html>\n<html lang="en"><head><meta charset="utf-8">' +
-  '<meta name="viewport" content="width=device-width, initial-scale=1"><title>Provider Sources | Garage Alchemy</title>' +
-  '<meta name="description" content="Provider source notes for the AI Marketplace Index.">' +
-  '<link rel="canonical" href="https://garage.dia.net.au/marketplace/sources.html">' +
-  '<link rel="stylesheet" href="../site-assets/site.css"><link rel="stylesheet" href="css/marketplace.css"></head>' +
-  '<body><header class="site-header shell"><a class="brand" href="../"><span class="brand-mark">GA</span>Garage Alchemy</a>' +
-  '<nav><a href="./">Marketplace</a></nav></header><main class="shell"><div class="market-heading">' +
-  '<p class="eyebrow">Marketplace / Evidence register</p><h1>Provider source notes</h1>' +
-  '<p class="notice">Initial source review on 17 December 2026. These notes do not validate the illustrative scores. ' +
-  'Check current regional prices and terms before subscribing.</p></div><div class="specialist-list">' +
-  sources + '</div><p><a href="methodology.md">Methodology</a> · <a href="./">Return to index</a></p></main></body></html>\n';
+const sources = data.providers.map(p => {
+  const guide = guides.providers[p.id];
+  const plans = data.plans.filter(plan => plan.providerId === p.id).map(plan => {
+    const r = reviews.plans[plan.id];
+    return '<details><summary>' + escape(plan.name) + ' · ' + formatPrice(plan) + ' reference · ' + escape(statusLabels[r.status]) +
+      '</summary><p>' + escape(r.finding) + '</p><p>Access · ' + escape(accessLabels[r.access]) +
+      '</p><p>Allowance · ' + escape(r.allowance) + '</p><p>Reset · ' + escape(r.reset) +
+      '</p><p>Observed monthly price · ' + (r.observedUsd === null ? 'Unconfirmed' : '$' + r.observedUsd.toFixed(2)) +
+      '</p><a href="' + escape(r.sourceUrl) + '">Official evidence ↗</a></details>';
+  }).join('');
+  return '<article class="panel source-card"><p class="eyebrow">' + escape(categories[p.category]) +
+    '</p><h2>' + escape(p.name) + '</h2><p><strong>Focus</strong> · ' + escape(guide.focus) +
+    '</p><p><strong>Also supports</strong> · ' + escape(guide.secondary.join(', ')) +
+    '</p><p><strong>Audience</strong> · ' + escape(guide.audience) + '</p><p><strong>Example</strong> · ' +
+    escape(guide.example) + '</p><p><strong>Upgrade</strong> · ' + escape(guide.upgrade) +
+    '</p><a href="' + escape(guide.sourceUrl) + '">Provider guide ↗</a>' + plans + '</article>';
+}).join('\n');
+const sourcePage = readingPage('Provider sources', 'Official source notes for consumer AI plans.', 'sources.html',
+  '<div class="market-heading"><p class="eyebrow">Marketplace / Evidence register</p><h1>Provider sources</h1>' +
+  '<p class="notice">Reviewed 17 December 2026. Source matches cover listed prices and names. ' +
+  'Scores remain provisional. Regional access and complete terms require confirmation.</p>' +
+  '<p><a href="methodology.html">Scoring methodology</a> · <a href="./">Return to index</a></p></div>' + sources);
 await writeFile(new URL('../marketplace/sources.html', import.meta.url), sourcePage);
+const methodPage = readingPage('Scoring methodology', 'How the AI Marketplace Index calculates and reviews scores.', 'methodology.html',
+  '<div class="market-heading"><p class="eyebrow">Marketplace / Open methodology</p><h1>Scoring methodology</h1>' +
+  '<p class="lede">Version 1.0.0 · Reference assessment 17 December 2026</p></div>' +
+  '<section class="panel"><h2>General usefulness</h2><p>Capacity contributes up to 4 points, breadth up to 3 and task completion up to 3. ' +
+  'The score is the sum of these contributions on a fixed 0–10 scale.</p>' +
+  '<p><strong>Score = capacity + breadth + task completion</strong></p>' +
+  '<p>For raw ratings on a 0–10 scale, the equivalent formula is 0.4 × capacity + 0.3 × breadth + 0.3 × completion. ' +
+  'The reference values already include these weights.</p></section>' +
+  '<section class="panel"><h2>Reading the chart</h2><p>Bars use a fixed scale. Recurring free plans appear first in ascending score order. ' +
+  'One-time and legacy access are identified separately. Paid plans follow their reference monthly USD price, then ascending score within each price group.</p>' +
+  '<p>Patterns identify the three score contributions. Reference prices can differ from current provider prices. ' +
+  'The plan detail and source register record observed differences.</p></section>' +
+  '<section class="panel"><h2>Evidence and uncertainty</h2><p>The 47 supplied scores are provisional editorial inputs. ' +
+  'Provider documentation supports plan facts and allowances where stated. It does not establish the scores. ' +
+  'A price match covers the named monthly price in the reviewed source. Regional eligibility, taxes and terms can vary.</p>' +
+  '<p>Specialist excellence, measured productivity and subscription value remain unmeasured. ' +
+  'Specialist tests should use category-specific criteria and repeatable tasks.</p>' +
+  '<p><a href="sources.html">Provider evidence register</a> · <a href="data/marketplace.v1.json">Reference dataset</a> · ' +
+  '<a href="data/provider-guides.v1.json">Provider guides</a> · <a href="data/plan-reviews.v1.json">Plan reviews</a> · ' +
+  '<a href="data/design-reference-2026-12-17.csv">Original CSV</a> · <a href="methodology.md">Markdown method</a></p></section>' +
+  '<section class="panel"><h2>Propose an improvement</h2><p>Suggest a change with the plan, region, date, official source and a reproducible task. ' +
+  'Include the proposed scoring rule and explain how it applies consistently.</p>' +
+  '<p><a href="https://github.com/PopeKael/wazza-garage/issues">Open the project issue tracker ↗</a></p></section>');
+await writeFile(new URL('../marketplace/methodology.html', import.meta.url), methodPage);
 const previewIds = ['gemini-free', 'google-ai-plus', 'chatgpt-go', 'google-ai-pro', 'chatgpt-plus'];
 const preview = previewIds.map(id => data.plans.find(p => p.id === id));
 if (preview.some(p => !p)) throw new Error('Missing preview plan');

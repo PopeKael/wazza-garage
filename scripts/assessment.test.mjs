@@ -1,10 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { generalScore, sortPlans, filterPlans, validateDataset, specialistCriteria } from '../marketplace/js/assessment.js';
+import { generalScore, sortPlans, filterPlans, validateDataset, specialistCriteria, stackSegments, popupPosition, validateResearch } from '../marketplace/js/assessment.js';
 
 const data = JSON.parse(await readFile(new URL('../marketplace/data/marketplace.v1.json', import.meta.url), 'utf8'));
 const csv = await readFile(new URL('../marketplace/data/design-reference-2026-12-17.csv', import.meta.url), 'utf8');
+const guides = JSON.parse(await readFile(new URL('../marketplace/data/provider-guides.v1.json', import.meta.url), 'utf8'));
+const reviews = JSON.parse(await readFile(new URL('../marketplace/data/plan-reviews.v1.json', import.meta.url), 'utf8'));
 
 test('reference data validates and retains every CSV row', () => {
   assert.deepEqual(validateDataset(data), []);
@@ -47,4 +49,52 @@ test('invalid scores and duplicate identifiers are rejected', () => {
   copy.plans[0].scores.capacity = 5;
   copy.plans.push(copy.plans[0]);
   assert.ok(validateDataset(copy).length >= 2);
+});
+
+test('every provider and all 47 plans have traceable research', () => {
+  assert.deepEqual(validateResearch(data, guides, reviews), []);
+  assert.equal(Object.keys(reviews.plans).length, data.plans.length);
+  assert.equal(Object.keys(guides.providers).length, data.providers.length);
+  const incomplete = structuredClone(reviews);
+  delete incomplete.plans[data.plans[0].id];
+  assert.ok(validateResearch(data, guides, incomplete).length);
+});
+
+test('stack segments preserve the fixed scale and total score', () => {
+  for (const plan of data.plans) {
+    const segments = stackSegments(plan);
+    assert.equal(segments.length, 3);
+    let bottom = 0;
+    for (const segment of segments) {
+      assert.ok(Math.abs(segment.bottom - bottom) < 1e-9);
+      bottom += segment.height;
+    }
+    assert.ok(Math.abs(bottom - generalScore(plan) * 10) < 1e-9);
+    assert.ok(bottom <= 100 + 1e-9);
+  }
+  assert.deepEqual(stackSegments({ scores: { capacity: null, breadth: 1, completion: 1 } }), []);
+});
+
+test('rollover placement stays in the viewport and prefers clear space', () => {
+  const size = { width: 300, height: 220 }, viewport = { width: 800, height: 700 };
+  for (const anchor of [
+    { left: 0, top: 350, bottom: 580, width: 100, height: 230 },
+    { left: 750, top: 20, bottom: 250, width: 100, height: 230 },
+    { left: 350, top: 160, bottom: 390, width: 100, height: 230 }
+  ]) {
+    const { x, y } = popupPosition(anchor, size, viewport);
+    assert.ok(x >= 0 && x + size.width <= viewport.width);
+    assert.ok(y >= 0 && y + size.height <= viewport.height);
+    assert.ok(y + size.height <= anchor.top || y >= anchor.bottom);
+  }
+});
+
+test('reviewed access separates one-time, legacy and unconfirmed plans', () => {
+  const free = filterPlans(data.plans, data.providers, { access: 'recurring-free', reviews });
+  assert.ok(free.every(p => reviews.plans[p.id].access === 'recurring-free'));
+  assert.ok(!free.some(p => p.id === 'runway-free-trial' || p.id === 'ideogram-legacy-free' || p.id === 'glm-free'));
+  assert.equal(filterPlans(data.plans, data.providers, { access: 'one-time', reviews })[0].id, 'runway-free-trial');
+  const sorted = sortPlans(data.plans, reviews);
+  const recurring = sorted.filter(p => reviews.plans[p.id].access === 'recurring-free');
+  assert.deepEqual(sorted.slice(0, recurring.length), recurring);
 });
