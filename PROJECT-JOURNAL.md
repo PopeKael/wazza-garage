@@ -4,6 +4,13 @@ This is the public-facing record of decisions, experiments, failures, and useful
 
 Keep private credentials, personal information, unpublished material, and raw Knowledge Vault data outside this file and outside the public repository.
 
+## 2026-12-17 — AI Workshop social image
+
+- Released the approved AI Workshop graphic as a versioned 1200 × 630 PNG.
+- Updated page-specific Open Graph and Twitter Card metadata. The homepage and marketplace retain their own images.
+- Build and 26 tests passed. Public crawler requests and release hashes were verified.
+- Release commit `6195141`. The private pre-release backup and rollback record were verified.
+
 ## 2026-12-17 — Marketplace social image
 
 - Released the approved AI Marketplace Index graphic as a versioned 1200 × 630 PNG.

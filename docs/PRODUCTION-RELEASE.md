@@ -49,3 +49,13 @@ Use the recorded complete backup. Preserve a separate copy of the failed release
 - Public marketplace and image requests returned HTTP 200 for browser, Twitterbot and Facebook crawler user agents. The image MIME type and dimensions matched. The homepage image, marketplace JavaScript and data retained their expected hashes.
 - The verified private backup is `20261217-200734-marketplace-social` in the Garage release-backup directory.
 - To roll back, restore `marketplace/index.html` from the backup and remove the new image after checking its release hash.
+
+
+## 2026-12-17 — AI Workshop social image
+
+- Released commit `61951415332e73b2a3d7c9c4fa8ea773d383714c`.
+- Added the dedicated 1200 × 630 PNG at `/assets/ai-workshop-social-v1.png` and updated sharing metadata for `/ai/`.
+- Build and all 26 regression tests passed. All 52 release files matched the SHA-256 manifest. Remaining production files were unchanged.
+- Public AI Workshop and image requests returned HTTP 200 for browser, Twitterbot and Facebook crawler user agents. The homepage and marketplace retained their dedicated images and matching hashes.
+- The verified private backup is `20261217-201208-ai-workshop-social` in the Garage release-backup directory.
+- To roll back, restore `ai/index.html` from the backup and remove the new image after checking its release hash.
