@@ -32,5 +32,16 @@ test('the main landing page retains the workshop and links to AI', async () => {
   const html = await readFile(new URL('index.html', root), 'utf8');
   for (const text of ['Ideas are only useful', 'id="workbench"', 'id="field-notes"',
     'id="closing"', 'data-video-id=', 'Explore the AI Workshop']) assert.ok(html.includes(text), text);
-  assert.match(html, /class="button-link primary" href="\/ai\/"/);
+  assert.match(html, /class="button-link primary" href="#inside-garage"/);
+  for (const href of ['/ai/', '/marketplace/', '#workbench']) assert.ok(html.includes('href="' + href + '"'));
+});
+
+test('cinematic entry remains usable without motion or JavaScript', async () => {
+  const html = await readFile(new URL('index.html', root), 'utf8');
+  const css = await readFile(new URL('site-assets/cinematic.css', root), 'utf8');
+  assert.ok(html.includes('id="inside-garage"'));
+  assert.ok(html.includes('href="#inside-garage"'));
+  assert.ok(!html.includes("classList.add('js')"));
+  assert.match(css, /prefers-reduced-motion: reduce[\s\S]*animation: none !important/);
+  assert.match(css, /@supports \(animation-timeline: scroll\(\)\)/);
 });
