@@ -1,0 +1,477 @@
+{
+  "schemaVersion": "1.0.0",
+  "reviewDate": "2026-12-17",
+  "notice": "Reference prices and scores remain unchanged. Source matches cover the named price only. Other terms and regional access require confirmation.",
+  "plans": {
+    "chatgpt-free": {
+      "status": "partial",
+      "observedUsd": 0,
+      "access": "recurring-free",
+      "allowance": "Tool limits vary by feature.",
+      "reset": "Reset timing varies by feature.",
+      "finding": "Free access confirmed. Exact limits can change.",
+      "sourceUrl": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
+      "checkedAt": "2026-12-17"
+    },
+    "chatgpt-go": {
+      "status": "matched",
+      "observedUsd": 8,
+      "access": "paid",
+      "allowance": "Higher image, upload and analysis limits than Free.",
+      "reset": "Feature-specific limits.",
+      "finding": "US monthly price listed by OpenAI.",
+      "sourceUrl": "https://openai.com/index/introducing-chatgpt-go/",
+      "checkedAt": "2026-12-17"
+    },
+    "chatgpt-plus": {
+      "status": "matched",
+      "observedUsd": 20,
+      "access": "paid",
+      "allowance": "Higher usage limits. Exact allowances vary.",
+      "reset": "Some limits are weekly or feature-specific.",
+      "finding": "US monthly price listed by OpenAI.",
+      "sourceUrl": "https://openai.com/index/introducing-chatgpt-go/",
+      "checkedAt": "2026-12-17"
+    },
+    "gemini-free": {
+      "status": "partial",
+      "observedUsd": 0,
+      "access": "recurring-free",
+      "allowance": "Standard Gemini app limits.",
+      "reset": "Limits vary by feature.",
+      "finding": "Google describes access without an AI plan.",
+      "sourceUrl": "https://support.google.com/gemini/answer/16275805",
+      "checkedAt": "2026-12-17"
+    },
+    "google-ai-plus": {
+      "status": "conflict",
+      "observedUsd": 9.99,
+      "access": "paid",
+      "allowance": "Gemini app limits listed at 2× standard.",
+      "reset": "Feature-specific.",
+      "finding": "US Google One page lists $9.99 monthly. Reference is $4.99. Regional offers vary.",
+      "sourceUrl": "https://one.google.com/about/plans",
+      "checkedAt": "2026-12-17"
+    },
+    "google-ai-pro": {
+      "status": "matched",
+      "observedUsd": 19.99,
+      "access": "paid",
+      "allowance": "Gemini app limits listed at 4× standard.",
+      "reset": "Feature-specific.",
+      "finding": "US Google One monthly price matches.",
+      "sourceUrl": "https://one.google.com/about/plans",
+      "checkedAt": "2026-12-17"
+    },
+    "microsoft-copilot-free": {
+      "status": "partial",
+      "observedUsd": 0,
+      "access": "recurring-free",
+      "allowance": "Free Copilot usage is limited.",
+      "reset": "Exact reset not stated in reviewed page.",
+      "finding": "Free Copilot is distinct from Microsoft 365 subscriptions.",
+      "sourceUrl": "https://www.microsoft.com/en/copilot/pricing/individuals",
+      "checkedAt": "2026-12-17"
+    },
+    "microsoft-365-personal": {
+      "status": "conflict",
+      "observedUsd": 8.49,
+      "access": "paid",
+      "allowance": "AI credits and feature limits depend on plan.",
+      "reset": "Monthly credits where applicable.",
+      "finding": "US monthly page lists $8.49. Reference is $9.99.",
+      "sourceUrl": "https://www.microsoft.com/en/copilot/pricing/individuals",
+      "checkedAt": "2026-12-17"
+    },
+    "microsoft-365-family": {
+      "status": "conflict",
+      "observedUsd": 10.49,
+      "access": "paid",
+      "allowance": "AI benefits for subscription owner only.",
+      "reset": "Monthly credits where applicable.",
+      "finding": "US monthly page lists $10.49. Reference is $12.99.",
+      "sourceUrl": "https://www.microsoft.com/en/copilot/pricing/individuals",
+      "checkedAt": "2026-12-17"
+    },
+    "microsoft-365-premium": {
+      "status": "matched",
+      "observedUsd": 19.99,
+      "access": "paid",
+      "allowance": "Higher Copilot usage than Personal and Family.",
+      "reset": "Feature-specific limits.",
+      "finding": "US monthly page lists $19.99.",
+      "sourceUrl": "https://www.microsoft.com/en/copilot/pricing/individuals",
+      "checkedAt": "2026-12-17"
+    },
+    "perplexity-free": {
+      "status": "partial",
+      "observedUsd": 0,
+      "access": "recurring-free",
+      "allowance": "3 Pro Searches per day and 1 research query per month in help table.",
+      "reset": "Daily and monthly limits.",
+      "finding": "Limits are subject to change.",
+      "sourceUrl": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you",
+      "checkedAt": "2026-12-17"
+    },
+    "perplexity-pro": {
+      "status": "matched",
+      "observedUsd": 20,
+      "access": "paid",
+      "allowance": "Pro Search and research limits are higher.",
+      "reset": "Help table describes weekly and monthly limits.",
+      "finding": "Official individual pricing lists $20 monthly.",
+      "sourceUrl": "https://www.perplexity.ai/enterprise/pricing",
+      "checkedAt": "2026-12-17"
+    },
+    "claude-free": {
+      "status": "partial",
+      "observedUsd": 0,
+      "access": "recurring-free",
+      "allowance": "Limited usage per session.",
+      "reset": "Session and weekly limits may apply.",
+      "finding": "Free plan listed at $0.",
+      "sourceUrl": "https://support.claude.com/en/articles/11049762-choose-a-claude-plan",
+      "checkedAt": "2026-12-17"
+    },
+    "claude-pro": {
+      "status": "matched",
+      "observedUsd": 20,
+      "access": "paid",
+      "allowance": "Standard paid capacity.",
+      "reset": "Session and weekly limits may apply.",
+      "finding": "$20 monthly or $200 annually listed.",
+      "sourceUrl": "https://support.claude.com/en/articles/11049762-choose-a-claude-plan",
+      "checkedAt": "2026-12-17"
+    },
+    "deepseek-free": {
+      "status": "partial",
+      "observedUsd": 0,
+      "access": "recurring-free",
+      "allowance": "Free app access. Numeric allowance unpublished in reviewed announcement.",
+      "reset": "Unpublished.",
+      "finding": "Announcement confirms free app access. Current regional availability needs checking.",
+      "sourceUrl": "https://www.deepseek.com/news/deepseek-app/",
+      "checkedAt": "2026-12-17"
+    },
+    "qwen-free": {
+      "status": "partial",
+      "observedUsd": 0,
+      "access": "recurring-free",
+      "allowance": "Free access advertised. Numeric allowance unpublished.",
+      "reset": "Unpublished.",
+      "finding": "Official landing page describes free use.",
+      "sourceUrl": "https://qwen.ai/",
+      "checkedAt": "2026-12-17"
+    },
+    "grok-free": {
+      "status": "partial",
+      "observedUsd": 0,
+      "access": "recurring-free",
+      "allowance": "Limited free usage.",
+      "reset": "Feature limits vary.",
+      "finding": "Grok pricing page lists Free. Account and region may affect access.",
+      "sourceUrl": "https://x.ai/pricing",
+      "checkedAt": "2026-12-17"
+    },
+    "grok-plus": {
+      "status": "conflict",
+      "observedUsd": null,
+      "access": "unconfirmed",
+      "allowance": "X Subscription Plus provides base usage.",
+      "reset": "Shared usage may be weekly.",
+      "finding": "X Subscription Plus lists $8. A standalone Grok Plus mapping is unconfirmed.",
+      "sourceUrl": "https://docs.x.ai/x-subscription/pricing",
+      "checkedAt": "2026-12-17"
+    },
+    "grok-premium": {
+      "status": "conflict",
+      "observedUsd": null,
+      "access": "unconfirmed",
+      "allowance": "X Subscription Premium lists 4× base usage.",
+      "reset": "Shared usage may be weekly.",
+      "finding": "X Subscription Premium lists $30. A standalone Grok Premium mapping is unconfirmed.",
+      "sourceUrl": "https://docs.x.ai/x-subscription/pricing",
+      "checkedAt": "2026-12-17"
+    },
+    "minimax-free": {
+      "status": "partial",
+      "observedUsd": 0,
+      "access": "recurring-free",
+      "allowance": "Daily login credits for MiniMax Code.",
+      "reset": "Daily claim.",
+      "finding": "Free Code tier listed. Mapping to general MiniMax chat needs confirmation.",
+      "sourceUrl": "https://agent.minimax.io/?open_pricing=1",
+      "checkedAt": "2026-12-17"
+    },
+    "minimax-go": {
+      "status": "matched",
+      "observedUsd": 22,
+      "access": "paid",
+      "allowance": "More Code usage than Free.",
+      "reset": "5-hour and weekly limits.",
+      "finding": "MiniMax Code Go lists $22 monthly. Product scope is Code.",
+      "sourceUrl": "https://agent.minimax.io/?open_pricing=1",
+      "checkedAt": "2026-12-17"
+    },
+    "glm-free": {
+      "status": "partial",
+      "observedUsd": null,
+      "access": "unconfirmed",
+      "allowance": "Free chat allowance not confirmed in coding pricing.",
+      "reset": "Unpublished.",
+      "finding": "ZCode pricing covers coding subscriptions. Reference Free plan mapping remains unclear.",
+      "sourceUrl": "https://zcode.z.ai/en",
+      "checkedAt": "2026-12-17"
+    },
+    "glm-coding-lite": {
+      "status": "partial",
+      "observedUsd": 18,
+      "access": "paid",
+      "allowance": "10,000 credits per week shown.",
+      "reset": "Weekly.",
+      "finding": "Lite shows $18 list price with a displayed discount. Eligibility and promotion vary.",
+      "sourceUrl": "https://zcode.z.ai/en",
+      "checkedAt": "2026-12-17"
+    },
+    "mistral-vibe-free": {
+      "status": "partial",
+      "observedUsd": 0,
+      "access": "recurring-free",
+      "allowance": "Limited messages, searches and coding sessions.",
+      "reset": "Numeric reset unpublished on pricing page.",
+      "finding": "Vibe Free listed.",
+      "sourceUrl": "https://mistral.ai/pricing/",
+      "checkedAt": "2026-12-17"
+    },
+    "mistral-vibe-pro": {
+      "status": "matched",
+      "observedUsd": 14.99,
+      "access": "paid",
+      "allowance": "More coding and long-running task access.",
+      "reset": "Exact quota unpublished on pricing page.",
+      "finding": "Vibe Pro lists $14.99 monthly.",
+      "sourceUrl": "https://mistral.ai/pricing/",
+      "checkedAt": "2026-12-17"
+    },
+    "github-copilot-free": {
+      "status": "partial",
+      "observedUsd": 0,
+      "access": "recurring-free",
+      "allowance": "Pricing page lists 2,000 completions per month.",
+      "reset": "Monthly.",
+      "finding": "Chat and agent allowances may follow separate credit rules.",
+      "sourceUrl": "https://github.com/features/copilot/plans",
+      "checkedAt": "2026-12-17"
+    },
+    "github-copilot-pro": {
+      "status": "matched",
+      "observedUsd": 10,
+      "access": "paid",
+      "allowance": "Included credits and additional usage options.",
+      "reset": "Monthly credits.",
+      "finding": "Pro lists $10 per month. Extra usage can cost more.",
+      "sourceUrl": "https://github.com/features/copilot/plans",
+      "checkedAt": "2026-12-17"
+    },
+    "suno-free": {
+      "status": "partial",
+      "observedUsd": 0,
+      "access": "recurring-free",
+      "allowance": "50 song credits per day.",
+      "reset": "Daily.",
+      "finding": "Free plan has standard features. Commercial rights require checking terms.",
+      "sourceUrl": "https://suno.com/pricing",
+      "checkedAt": "2026-12-17"
+    },
+    "suno-pro": {
+      "status": "matched",
+      "observedUsd": 10,
+      "access": "paid",
+      "allowance": "2,500 song credits per month.",
+      "reset": "Monthly.",
+      "finding": "Pro lists $10 monthly. Annual equivalent differs.",
+      "sourceUrl": "https://suno.com/pricing",
+      "checkedAt": "2026-12-17"
+    },
+    "elevenlabs-free": {
+      "status": "partial",
+      "observedUsd": 0,
+      "access": "recurring-free",
+      "allowance": "10,000 credits per month.",
+      "reset": "Monthly.",
+      "finding": "Free creative plan listed.",
+      "sourceUrl": "https://elevenlabs.io/pricing",
+      "checkedAt": "2026-12-17"
+    },
+    "elevenlabs-starter": {
+      "status": "matched",
+      "observedUsd": 6,
+      "access": "paid",
+      "allowance": "30,000 credits per month.",
+      "reset": "Monthly.",
+      "finding": "Regular price $6 monthly. Introductory prices may differ.",
+      "sourceUrl": "https://elevenlabs.io/pricing",
+      "checkedAt": "2026-12-17"
+    },
+    "elevenlabs-creator": {
+      "status": "matched",
+      "observedUsd": 22,
+      "access": "paid",
+      "allowance": "121,000 credits per month at regular tier.",
+      "reset": "Monthly.",
+      "finding": "Regular price $22 monthly. Check current promotions.",
+      "sourceUrl": "https://elevenlabs.io/pricing",
+      "checkedAt": "2026-12-17"
+    },
+    "leonardo-free": {
+      "status": "partial",
+      "observedUsd": 0,
+      "access": "recurring-free",
+      "allowance": "150 fast tokens daily. Public creations.",
+      "reset": "Daily.",
+      "finding": "Free tier listed.",
+      "sourceUrl": "https://leonardo.ai/pricing",
+      "checkedAt": "2026-12-17"
+    },
+    "leonardo-essential": {
+      "status": "matched",
+      "observedUsd": 12,
+      "access": "paid",
+      "allowance": "8,500 fast tokens per month.",
+      "reset": "Monthly.",
+      "finding": "Essential lists $12 monthly and private creations.",
+      "sourceUrl": "https://leonardo.ai/pricing",
+      "checkedAt": "2026-12-17"
+    },
+    "midjourney-basic": {
+      "status": "matched",
+      "observedUsd": 10,
+      "access": "paid",
+      "allowance": "200 minutes of fast GPU time per month.",
+      "reset": "Monthly.",
+      "finding": "Basic lists $10 monthly. Stealth requires higher tiers.",
+      "sourceUrl": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
+      "checkedAt": "2026-12-17"
+    },
+    "firefly-free": {
+      "status": "partial",
+      "observedUsd": 0,
+      "access": "recurring-free",
+      "allowance": "Limited free daily generations.",
+      "reset": "Daily.",
+      "finding": "Free access includes limited generations.",
+      "sourceUrl": "https://www.adobe.com/products/firefly/plans.html?locale=en-US",
+      "checkedAt": "2026-12-17"
+    },
+    "firefly-standard": {
+      "status": "matched",
+      "observedUsd": 9.99,
+      "access": "paid",
+      "allowance": "2,000 generative credits per month.",
+      "reset": "Monthly.",
+      "finding": "US Standard lists $9.99 monthly.",
+      "sourceUrl": "https://www.adobe.com/products/firefly/plans.html?locale=en-US",
+      "checkedAt": "2026-12-17"
+    },
+    "firefly-pro": {
+      "status": "matched",
+      "observedUsd": 19.99,
+      "access": "paid",
+      "allowance": "4,000 generative credits per month.",
+      "reset": "Monthly.",
+      "finding": "US Pro lists $19.99 monthly.",
+      "sourceUrl": "https://www.adobe.com/products/firefly/plans.html?locale=en-US",
+      "checkedAt": "2026-12-17"
+    },
+    "ideogram-legacy-free": {
+      "status": "legacy",
+      "observedUsd": null,
+      "access": "legacy",
+      "allowance": "Some existing accounts qualify for weekly credits.",
+      "reset": "Weekly for eligible accounts.",
+      "finding": "New accounts may have browsing access only. Legacy access is account-dependent.",
+      "sourceUrl": "https://docs.ideogram.ai/plans-and-billing/available-plans",
+      "checkedAt": "2026-12-17"
+    },
+    "ideogram-plus": {
+      "status": "matched",
+      "observedUsd": 20,
+      "access": "paid",
+      "allowance": "2,400 credits per month.",
+      "reset": "Monthly.",
+      "finding": "Plus lists $20 monthly before tax.",
+      "sourceUrl": "https://docs.ideogram.ai/plans-and-billing/available-plans",
+      "checkedAt": "2026-12-17"
+    },
+    "canva-free": {
+      "status": "partial",
+      "observedUsd": 0,
+      "access": "recurring-free",
+      "allowance": "Some AI features have monthly usage limits.",
+      "reset": "Monthly for cited features.",
+      "finding": "Feature access varies. Exact quotas need checking.",
+      "sourceUrl": "https://www.canva.com/help/new-canva-ai/",
+      "checkedAt": "2026-12-17"
+    },
+    "canva-pro": {
+      "status": "partial",
+      "observedUsd": null,
+      "access": "paid",
+      "allowance": "AI feature limits vary by tool.",
+      "reset": "Varies by feature.",
+      "finding": "Pro is listed. Local monthly price requires confirmation.",
+      "sourceUrl": "https://www.canva.com/help/new-canva-ai/",
+      "checkedAt": "2026-12-17"
+    },
+    "runway-free-trial": {
+      "status": "partial",
+      "observedUsd": 0,
+      "access": "one-time",
+      "allowance": "125 credits once.",
+      "reset": "No reset.",
+      "finding": "Runway calls this Free. Credits do not renew.",
+      "sourceUrl": "https://help.runwayml.com/hc/en-us/articles/15124877443219-How-do-credits-work",
+      "checkedAt": "2026-12-17"
+    },
+    "runway-standard": {
+      "status": "matched",
+      "observedUsd": 15,
+      "access": "paid",
+      "allowance": "625 credits per month.",
+      "reset": "Monthly.",
+      "finding": "Standard monthly price $15. Check current checkout.",
+      "sourceUrl": "https://app.runwayml.com/home?plan=standard",
+      "checkedAt": "2026-12-17"
+    },
+    "pixverse-free": {
+      "status": "partial",
+      "observedUsd": 0,
+      "access": "recurring-free",
+      "allowance": "Basic lists 60 initial credits and 30 daily credits.",
+      "reset": "Daily credits.",
+      "finding": "The current free tier is named Basic.",
+      "sourceUrl": "https://app.pixverse.ai/subscribe",
+      "checkedAt": "2026-12-17"
+    },
+    "pixverse-standard": {
+      "status": "matched",
+      "observedUsd": 10,
+      "access": "paid",
+      "allowance": "1,200 membership credits per cycle.",
+      "reset": "Monthly cycle.",
+      "finding": "Standard lists $10 monthly.",
+      "sourceUrl": "https://app.pixverse.ai/subscribe",
+      "checkedAt": "2026-12-17"
+    },
+    "poe-free": {
+      "status": "partial",
+      "observedUsd": 0,
+      "access": "recurring-free",
+      "allowance": "Available points depend on account and bot.",
+      "reset": "Free allowance reset unconfirmed.",
+      "finding": "Free access exists. Exact point allocation needs checking.",
+      "sourceUrl": "https://help.poe.com/hc/en-us/articles/19945140063636-Poe-Purchases-FAQs",
+      "checkedAt": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "schemaVersion": "1.0.0",
+  "reviewDate": "2026-12-17",
+  "notice": "Provider descriptions and source checks. Examples are suggested workflows. Allowances may change by region, feature and account.",
+  "providers": {
+    "chatgpt": {
+      "focus": "General assistance",
+      "secondary": [
+        "Writing",
+        "File analysis",
+        "Web search"
+      ],
+      "audience": "Everyday learners and knowledge workers",
+      "example": "Turn meeting notes into an action list and check the source notes.",
+      "upgrade": "Go adds higher tool limits. Plus offers further capacity.",
+      "sourceUrl": "https://help.openai.com/en/articles/11989085-what-is-chatgpt-go"
+    },
+    "gemini": {
+      "focus": "General assistance",
+      "secondary": [
+        "Research",
+        "Multimodal input",
+        "Google apps"
+      ],
+      "audience": "People using Google services",
+      "example": "Summarise a document and explore follow-up questions.",
+      "upgrade": "Google AI Plus and Pro raise app limits. Check regional offers.",
+      "sourceUrl": "https://support.google.com/gemini/answer/16275805"
+    },
+    "microsoft": {
+      "focus": "Office productivity",
+      "secondary": [
+        "Document drafting",
+        "Spreadsheets",
+        "Copilot chat"
+      ],
+      "audience": "Office users and households",
+      "example": "Draft a Word document from a short outline.",
+      "upgrade": "Compare Personal, Family and Premium. AI benefits apply to the owner.",
+      "sourceUrl": "https://support.microsoft.com/en-us/microsoft-365-copilot/ai-credits-and-limits-for-microsoft-365-subscriptions"
+    },
+    "perplexity": {
+      "focus": "Web research",
+      "secondary": [
+        "Source citations",
+        "File analysis",
+        "Research reports"
+      ],
+      "audience": "Readers researching questions",
+      "example": "Find recent primary sources for a topic and inspect the citations.",
+      "upgrade": "Pro expands research and model access.",
+      "sourceUrl": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you"
+    },
+    "claude": {
+      "focus": "General assistance",
+      "secondary": [
+        "Writing",
+        "Analysis",
+        "Coding"
+      ],
+      "audience": "Writers and knowledge workers",
+      "example": "Review a long draft for inconsistencies.",
+      "upgrade": "Pro increases usage. Max is available for heavier use.",
+      "sourceUrl": "https://support.claude.com/en/articles/11049762-choose-a-claude-plan"
+    },
+    "deepseek": {
+      "focus": "Conversational reasoning",
+      "secondary": [
+        "Web search",
+        "Writing",
+        "Coding help"
+      ],
+      "audience": "People exploring general chat",
+      "example": "Ask for a step-by-step explanation of an unfamiliar topic.",
+      "upgrade": "No consumer paid tier confirmed in the reviewed app announcement.",
+      "sourceUrl": "https://www.deepseek.com/news/deepseek-app/"
+    },
+    "qwen": {
+      "focus": "General assistance",
+      "secondary": [
+        "Search",
+        "Image generation",
+        "Artifacts"
+      ],
+      "audience": "People experimenting with multimodal chat",
+      "example": "Ask for an outline and a visual concept for a presentation.",
+      "upgrade": "Consumer upgrade path needs confirmation.",
+      "sourceUrl": "https://qwen.ai/"
+    },
+    "grok": {
+      "focus": "General assistance",
+      "secondary": [
+        "Web search",
+        "X search",
+        "Voice"
+      ],
+      "audience": "People following web and X discussions",
+      "example": "Explore a current topic and check linked sources.",
+      "upgrade": "Current X Subscription and SuperGrok routes differ. Check account eligibility.",
+      "sourceUrl": "https://docs.x.ai/x-subscription/pricing"
+    },
+    "minimax": {
+      "focus": "Multimodal assistance",
+      "secondary": [
+        "Coding",
+        "Search",
+        "Content creation"
+      ],
+      "audience": "Creators and people using coding agents",
+      "example": "Draft a script and revise it in MiniMax Code.",
+      "upgrade": "MiniMax Code offers Go and higher M Plan tiers.",
+      "sourceUrl": "https://agent.minimax.io/?open_pricing=1"
+    },
+    "glm": {
+      "focus": "Coding assistance",
+      "secondary": [
+        "Agent workflows",
+        "Repository work"
+      ],
+      "audience": "People using coding editors and agents",
+      "example": "Ask a coding agent to explain a small repository.",
+      "upgrade": "GLM Coding Plan offers Lite and higher tiers. Free chat mapping needs confirmation.",
+      "sourceUrl": "https://zcode.z.ai/en"
+    },
+    "mistral": {
+      "focus": "Coding and personal assistance",
+      "secondary": [
+        "Web search",
+        "Image editing",
+        "Connectors"
+      ],
+      "audience": "People using Vibe for everyday tasks and coding",
+      "example": "Use Vibe to outline a coding change and review the result.",
+      "upgrade": "Vibe Pro offers more coding capacity.",
+      "sourceUrl": "https://mistral.ai/pricing/"
+    },
+    "github": {
+      "focus": "Coding assistance",
+      "secondary": [
+        "Editor completion",
+        "Chat",
+        "Agent workflows"
+      ],
+      "audience": "Developers working in supported editors",
+      "example": "Suggest and review a small code change in an editor.",
+      "upgrade": "Copilot Pro and higher individual plans increase included usage.",
+      "sourceUrl": "https://github.com/features/copilot/plans"
+    },
+    "suno": {
+      "focus": "Music generation",
+      "secondary": [
+        "Song creation",
+        "Lyrics",
+        "Audio generation"
+      ],
+      "audience": "Songwriters and hobby creators",
+      "example": "Create a short song from a genre and lyric prompt.",
+      "upgrade": "Pro adds monthly credits and commercial-use terms.",
+      "sourceUrl": "https://suno.com/pricing"
+    },
+    "elevenlabs": {
+      "focus": "Speech and audio",
+      "secondary": [
+        "Text to speech",
+        "Sound effects",
+        "Voice tools"
+      ],
+      "audience": "Narrators and audio creators",
+      "example": "Turn a short script into a narration sample.",
+      "upgrade": "Starter and Creator add credits. Review voice and commercial terms.",
+      "sourceUrl": "https://elevenlabs.io/pricing"
+    },
+    "leonardo": {
+      "focus": "Image generation",
+      "secondary": [
+        "Image editing",
+        "Video",
+        "Design assets"
+      ],
+      "audience": "Visual creators and hobbyists",
+      "example": "Generate several concepts for a poster.",
+      "upgrade": "Essential adds monthly tokens and private creations.",
+      "sourceUrl": "https://leonardo.ai/pricing"
+    },
+    "midjourney": {
+      "focus": "Image generation",
+      "secondary": [
+        "Visual styles",
+        "Image editing",
+        "Video"
+      ],
+      "audience": "Illustrators and visual explorers",
+      "example": "Explore visual directions for a scene.",
+      "upgrade": "Basic and higher subscriptions offer different GPU allowances.",
+      "sourceUrl": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans"
+    },
+    "firefly": {
+      "focus": "Creative image generation",
+      "secondary": [
+        "Generative editing",
+        "Video",
+        "Audio"
+      ],
+      "audience": "Designers and creative hobbyists",
+      "example": "Extend the background of an image for a layout.",
+      "upgrade": "Standard and Pro add monthly generative credits.",
+      "sourceUrl": "https://www.adobe.com/products/firefly/plans.html?locale=en-US"
+    },
+    "ideogram": {
+      "focus": "Image generation",
+      "secondary": [
+        "Typography",
+        "Image editing",
+        "Design"
+      ],
+      "audience": "Creators making text-heavy graphics",
+      "example": "Create a poster concept with lettering.",
+      "upgrade": "Plus offers monthly credits. Legacy free eligibility varies.",
+      "sourceUrl": "https://docs.ideogram.ai/plans-and-billing/available-plans"
+    },
+    "canva": {
+      "focus": "Visual design",
+      "secondary": [
+        "Presentations",
+        "Templates",
+        "AI writing"
+      ],
+      "audience": "People preparing everyday visual content",
+      "example": "Draft a slide deck and edit its layout.",
+      "upgrade": "Pro adds design features. Check local monthly pricing.",
+      "sourceUrl": "https://www.canva.com/help/new-canva-ai/"
+    },
+    "runway": {
+      "focus": "Video generation",
+      "secondary": [
+        "Image generation",
+        "Editing",
+        "Audio"
+      ],
+      "audience": "Video creators testing visual effects",
+      "example": "Animate a still image into a short clip.",
+      "upgrade": "Standard adds monthly credits after the one-time free allocation.",
+      "sourceUrl": "https://help.runwayml.com/hc/en-us/articles/15124877443219-How-do-credits-work"
+    },
+    "pixverse": {
+      "focus": "Video generation",
+      "secondary": [
+        "Image animation",
+        "Effects"
+      ],
+      "audience": "Creators making short clips",
+      "example": "Animate a still illustration with a motion prompt.",
+      "upgrade": "Standard adds membership credits to the Basic allowance.",
+      "sourceUrl": "https://app.pixverse.ai/subscribe"
+    },
+    "poe": {
+      "focus": "Multi-model chat",
+      "secondary": [
+        "Model comparison",
+        "Bots",
+        "File interaction"
+      ],
+      "audience": "People comparing chat models",
+      "example": "Try the same writing prompt with two available bots.",
+      "upgrade": "Paid subscriptions add compute points. Prices vary by region.",
+      "sourceUrl": "https://help.poe.com/hc/en-us/articles/19945140063636-Poe-Purchases-FAQs"
+    }
+  }
+}

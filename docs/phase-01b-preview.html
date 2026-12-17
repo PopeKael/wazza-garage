@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phase 01B Review Preview | Garage Alchemy</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#17191b;color:#eee9df;font:15px/1.5 "Segoe UI",system-ui,sans-serif}
+header,main{padding:20px clamp(16px,3vw,44px)}
+header{border-bottom:1px solid #49443b}
+h1{margin:0;font-size:1.7rem}
+p{margin:6px 0 12px;color:#c2bdb3}
+label{display:inline-flex;flex-direction:column;gap:4px;margin:0 12px 12px 0}
+select,a{color:#efb86e}
+select{background:#24272a;border:1px solid #59544c;border-radius:6px;padding:9px;font:inherit}
+.stage{overflow:auto;padding:18px;background:#0d0f11;border:1px solid #393c40;border-radius:10px}
+iframe{display:block;border:1px solid #69543b;margin:auto;width:100%;height:740px;background:#111315}
+.review{margin-top:24px}
+</style>
+</head>
+<body>
+<header><h1>Phase 01B · Design review</h1><p>Local review workspace. The frame uses the selected viewport width.</p></header>
+<main>
+<label>Page<select id="page"><option value="../">Homepage</option><option value="../marketplace/">Marketplace</option><option value="../workshop-archive.html">Workshop archive</option></select></label>
+<label>Viewport<select id="width"><option value="100%">Available width</option><option value="375px">Mobile · 375 px</option><option value="768px">Tablet · 768 px</option><option value="1280px">Desktop · 1280 px</option></select></label>
+<a id="open" href="../" target="_blank" rel="noopener">Open page separately ↗</a>
+<div class="stage"><iframe id="preview" title="Selected Garage Alchemy page" src="../"></iframe></div>
+<section class="review"><h2>Review checklist</h2>
+<ul><li>Assess the headline, instrument illustration, spacing and bronze accents.</li>
+<li>Check the homepage and navigation at each width.</li>
+<li>Compare plans, change the budget and category, and try the specialist view.</li>
+<li>Check keyboard focus, chart labels and the full data table.</li>
+<li>Review the archive and its click-to-load media controls.</li></ul>
+<p><a href="PHASE-01B-REVIEW.md">Read the review brief</a></p></section>
+</main>
+<script>
+const page = document.getElementById('page');
+const width = document.getElementById('width');
+const preview = document.getElementById('preview');
+page.addEventListener('change', () => {
+  preview.src = page.value;
+  document.getElementById('open').href = page.value;
+});
+width.addEventListener('change', () => { preview.style.width = width.value; });
+</script>
+</body>
+</html>

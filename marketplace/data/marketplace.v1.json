@@ -1,0 +1,1765 @@
+{
+  "schemaVersion": "1.1.0",
+  "methodologyVersion": "1.0.0",
+  "referenceDate": "2026-12-17",
+  "publishedAt": null,
+  "assessmentDate": "2026-12-17",
+  "notice": "Design reference scores and prices. No measured benchmark. Regional availability and entitlements require verification.",
+  "providers": [
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "category": "general",
+      "sourceUrl": "https://chatgpt.com/pricing",
+      "capability": "Writing, research and file analysis",
+      "regionalAvailability": "Unverified",
+      "limitations": "Usage limits vary by plan and feature. Exact allowances are unverified."
+    },
+    {
+      "id": "gemini",
+      "name": "Google Gemini",
+      "category": "general",
+      "sourceUrl": "https://one.google.com/intl/en_us/about/explore/for-creative-pros/",
+      "capability": "Multimodal assistance and research",
+      "regionalAvailability": "Unverified",
+      "limitations": "Regional eligibility and exact feature limits require confirmation."
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft Copilot",
+      "category": "productivity",
+      "sourceUrl": "https://www.microsoft.com/en/copilot/pricing/individuals",
+      "capability": "Office documents and Copilot assistance",
+      "regionalAvailability": "Unverified",
+      "limitations": "AI benefits apply to the subscription owner. App eligibility and limits vary."
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "category": "research",
+      "sourceUrl": "https://www.perplexity.ai/pro",
+      "capability": "Web research with linked sources",
+      "regionalAvailability": "Unverified",
+      "limitations": "Research and model usage limits vary. Exact allowances are unverified."
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "category": "general",
+      "sourceUrl": "https://claude.com/pricing",
+      "capability": "Writing, analysis and coding",
+      "regionalAvailability": "Unverified",
+      "limitations": "Usage windows and limits vary with the task and plan."
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "category": "general",
+      "sourceUrl": "https://chat.deepseek.com/",
+      "capability": "Conversational assistance and reasoning",
+      "regionalAvailability": "Unverified",
+      "limitations": "Regional availability and service limits are unverified."
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen",
+      "category": "general",
+      "sourceUrl": "https://qwen.ai/",
+      "capability": "Chat, research and creative tools",
+      "regionalAvailability": "Unverified",
+      "limitations": "Feature availability and usage limits are unverified."
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "category": "general",
+      "sourceUrl": "https://x.ai/pricing",
+      "capability": "Chat and web or X search",
+      "regionalAvailability": "Unverified",
+      "limitations": "Plan names and access channels vary. Reference tiers need confirmation."
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "category": "general",
+      "sourceUrl": "https://agent.minimax.io/?open_pricing=1",
+      "capability": "Multimodal chat and coding",
+      "regionalAvailability": "Unverified",
+      "limitations": "The mapping between chat and coding subscriptions needs confirmation."
+    },
+    {
+      "id": "glm",
+      "name": "GLM / Z.ai",
+      "category": "coding",
+      "sourceUrl": "https://zcode.z.ai/en",
+      "capability": "Coding assistance",
+      "regionalAvailability": "Unverified",
+      "limitations": "Coding credits and eligible tools depend on the plan."
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral Vibe",
+      "category": "coding",
+      "sourceUrl": "https://mistral.ai/pricing/",
+      "capability": "Coding and agent workflows",
+      "regionalAvailability": "Unverified",
+      "limitations": "Vibe usage limits and supported workflows depend on the plan."
+    },
+    {
+      "id": "github",
+      "name": "GitHub Copilot",
+      "category": "coding",
+      "sourceUrl": "https://github.com/features/copilot/plans",
+      "capability": "Coding assistance in editors",
+      "regionalAvailability": "Unverified",
+      "limitations": "Editor access and included credits vary. Extra credits may incur charges."
+    },
+    {
+      "id": "suno",
+      "name": "Suno",
+      "category": "music",
+      "sourceUrl": "https://suno.com/pricing",
+      "capability": "Song generation",
+      "regionalAvailability": "Unverified",
+      "limitations": "Commercial use depends on the paid plan and current terms."
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "category": "audio",
+      "sourceUrl": "https://elevenlabs.io/pricing",
+      "capability": "Speech synthesis and audio tools",
+      "regionalAvailability": "Unverified",
+      "limitations": "Credits and commercial rights vary by plan."
+    },
+    {
+      "id": "leonardo",
+      "name": "Leonardo",
+      "category": "image",
+      "sourceUrl": "https://leonardo.ai/pricing",
+      "capability": "Image generation and editing",
+      "regionalAvailability": "Unverified",
+      "limitations": "Token allowances and privacy options vary by plan."
+    },
+    {
+      "id": "midjourney",
+      "name": "Midjourney",
+      "category": "image",
+      "sourceUrl": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
+      "capability": "Image generation",
+      "regionalAvailability": "Unverified",
+      "limitations": "Private generation is limited to eligible tiers."
+    },
+    {
+      "id": "firefly",
+      "name": "Adobe Firefly",
+      "category": "image",
+      "sourceUrl": "https://www.adobe.com/products/firefly/plans.html?locale=en-US",
+      "capability": "Generative image and creative editing",
+      "regionalAvailability": "Unverified",
+      "limitations": "Credits and model access vary by plan and may change with promotions."
+    },
+    {
+      "id": "ideogram",
+      "name": "Ideogram",
+      "category": "image",
+      "sourceUrl": "https://docs.ideogram.ai/plans-and-billing/available-plans",
+      "capability": "Images and typography",
+      "regionalAvailability": "Unverified",
+      "limitations": "New accounts may have browsing access only. Legacy free access is account-dependent."
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "category": "design",
+      "sourceUrl": "https://www.canva.com/pricing/",
+      "capability": "Visual design and presentations",
+      "regionalAvailability": "Unverified",
+      "limitations": "Reference price differs from the US page reviewed. Check local billing."
+    },
+    {
+      "id": "runway",
+      "name": "Runway",
+      "category": "video",
+      "sourceUrl": "https://help.runwayml.com/hc/en-us/articles/50404627334547-Free-plan-details",
+      "capability": "Video generation and editing",
+      "regionalAvailability": "Unverified",
+      "limitations": "Free credits are one-time and do not renew."
+    },
+    {
+      "id": "pixverse",
+      "name": "PixVerse",
+      "category": "video",
+      "sourceUrl": "https://pixverse.ai/en/ai-info-page",
+      "capability": "Video generation",
+      "regionalAvailability": "Unverified",
+      "limitations": "Credit allowances and billing cadence vary by plan."
+    },
+    {
+      "id": "poe",
+      "name": "Poe",
+      "category": "general",
+      "sourceUrl": "https://poe.com/subscription_plans",
+      "capability": "Access to multiple chat models",
+      "regionalAvailability": "Unverified",
+      "limitations": "Model access uses points and local subscription prices can vary."
+    }
+  ],
+  "plans": [
+    {
+      "id": "chatgpt-free",
+      "providerId": "chatgpt",
+      "name": "ChatGPT Free",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "free",
+      "scores": {
+        "capacity": 1.6,
+        "breadth": 1.5,
+        "completion": 1.6
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "chatgpt-go",
+      "providerId": "chatgpt",
+      "name": "ChatGPT Go",
+      "price": {
+        "amount": 8,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "subscription",
+      "scores": {
+        "capacity": 2.3,
+        "breadth": 1.5,
+        "completion": 1.8
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "chatgpt-plus",
+      "providerId": "chatgpt",
+      "name": "ChatGPT Plus",
+      "price": {
+        "amount": 20,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "subscription",
+      "scores": {
+        "capacity": 3.2,
+        "breadth": 2.4,
+        "completion": 2.9
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "gemini-free",
+      "providerId": "gemini",
+      "name": "Gemini Free",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "free",
+      "scores": {
+        "capacity": 1.7,
+        "breadth": 2.1,
+        "completion": 1.7
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "google-ai-plus",
+      "providerId": "gemini",
+      "name": "Google AI Plus",
+      "price": {
+        "amount": 4.99,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "subscription",
+      "scores": {
+        "capacity": 2.1,
+        "breadth": 2.4,
+        "completion": 2
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "google-ai-pro",
+      "providerId": "gemini",
+      "name": "Google AI Pro",
+      "price": {
+        "amount": 19.99,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "subscription",
+      "scores": {
+        "capacity": 3.5,
+        "breadth": 3,
+        "completion": 2.8
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "microsoft-copilot-free",
+      "providerId": "microsoft",
+      "name": "Microsoft Copilot Free",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "free",
+      "scores": {
+        "capacity": 1.4,
+        "breadth": 0.9,
+        "completion": 1.3
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "microsoft-365-personal",
+      "providerId": "microsoft",
+      "name": "Microsoft 365 Personal",
+      "price": {
+        "amount": 9.99,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "subscription",
+      "scores": {
+        "capacity": 2.5,
+        "breadth": 1.8,
+        "completion": 2.4
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "microsoft-365-family",
+      "providerId": "microsoft",
+      "name": "Microsoft 365 Family",
+      "price": {
+        "amount": 12.99,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "subscription",
+      "scores": {
+        "capacity": 2.6,
+        "breadth": 1.8,
+        "completion": 2.4
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "microsoft-365-premium",
+      "providerId": "microsoft",
+      "name": "Microsoft 365 Premium",
+      "price": {
+        "amount": 19.99,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "subscription",
+      "scores": {
+        "capacity": 3,
+        "breadth": 2.4,
+        "completion": 2.7
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "perplexity-free",
+      "providerId": "perplexity",
+      "name": "Perplexity Free",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "free",
+      "scores": {
+        "capacity": 1.5,
+        "breadth": 0.6,
+        "completion": 1.5
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "perplexity-pro",
+      "providerId": "perplexity",
+      "name": "Perplexity Pro",
+      "price": {
+        "amount": 20,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "subscription",
+      "scores": {
+        "capacity": 2.9,
+        "breadth": 2.4,
+        "completion": 2.7
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "claude-free",
+      "providerId": "claude",
+      "name": "Claude Free",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "free",
+      "scores": {
+        "capacity": 1.3,
+        "breadth": 1.5,
+        "completion": 1.7
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "claude-pro",
+      "providerId": "claude",
+      "name": "Claude Pro",
+      "price": {
+        "amount": 20,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "subscription",
+      "scores": {
+        "capacity": 2.8,
+        "breadth": 1.8,
+        "completion": 2.9
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "deepseek-free",
+      "providerId": "deepseek",
+      "name": "DeepSeek Free",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "free",
+      "scores": {
+        "capacity": 1.9,
+        "breadth": 0.6,
+        "completion": 1.8
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "qwen-free",
+      "providerId": "qwen",
+      "name": "Qwen Free",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "free",
+      "scores": {
+        "capacity": 1.7,
+        "breadth": 1.8,
+        "completion": 1.8
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "grok-free",
+      "providerId": "grok",
+      "name": "Grok Free",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "free",
+      "scores": {
+        "capacity": 1.2,
+        "breadth": 0.6,
+        "completion": 1.4
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "grok-plus",
+      "providerId": "grok",
+      "name": "Grok Plus",
+      "price": {
+        "amount": 8,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "subscription",
+      "scores": {
+        "capacity": 2,
+        "breadth": 1.2,
+        "completion": 1.9
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "grok-premium",
+      "providerId": "grok",
+      "name": "Grok Premium",
+      "price": {
+        "amount": 30,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "subscription",
+      "scores": {
+        "capacity": 3.1,
+        "breadth": 1.8,
+        "completion": 2.6
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "minimax-free",
+      "providerId": "minimax",
+      "name": "MiniMax Free",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "free",
+      "scores": {
+        "capacity": 1.1,
+        "breadth": 0.9,
+        "completion": 1.4
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "minimax-go",
+      "providerId": "minimax",
+      "name": "MiniMax Go",
+      "price": {
+        "amount": 22,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "subscription",
+      "scores": {
+        "capacity": 3,
+        "breadth": 2.1,
+        "completion": 2.8
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "glm-free",
+      "providerId": "glm",
+      "name": "GLM Free",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "free",
+      "scores": {
+        "capacity": 1.3,
+        "breadth": 0.6,
+        "completion": 1.3
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "glm-coding-lite",
+      "providerId": "glm",
+      "name": "GLM Coding Lite",
+      "price": {
+        "amount": 18,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "subscription",
+      "scores": {
+        "capacity": 2.8,
+        "breadth": 0.9,
+        "completion": 2.7
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "mistral-vibe-free",
+      "providerId": "mistral",
+      "name": "Mistral Vibe Free",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "free",
+      "scores": {
+        "capacity": 1.3,
+        "breadth": 1.5,
+        "completion": 1.5
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "mistral-vibe-pro",
+      "providerId": "mistral",
+      "name": "Mistral Vibe Pro",
+      "price": {
+        "amount": 14.99,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "subscription",
+      "scores": {
+        "capacity": 2.8,
+        "breadth": 2.1,
+        "completion": 2.5
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "github-copilot-free",
+      "providerId": "github",
+      "name": "GitHub Copilot Free",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "free",
+      "scores": {
+        "capacity": 1.3,
+        "breadth": 0.3,
+        "completion": 1.5
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "github-copilot-pro",
+      "providerId": "github",
+      "name": "GitHub Copilot Pro",
+      "price": {
+        "amount": 10,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "subscription",
+      "scores": {
+        "capacity": 2.7,
+        "breadth": 0.9,
+        "completion": 2.5
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "suno-free",
+      "providerId": "suno",
+      "name": "Suno Free",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "free",
+      "scores": {
+        "capacity": 1.4,
+        "breadth": 0.3,
+        "completion": 1.2
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "suno-pro",
+      "providerId": "suno",
+      "name": "Suno Pro",
+      "price": {
+        "amount": 10,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "subscription",
+      "scores": {
+        "capacity": 2.8,
+        "breadth": 0.3,
+        "completion": 2.3
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "elevenlabs-free",
+      "providerId": "elevenlabs",
+      "name": "ElevenLabs Free",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "free",
+      "scores": {
+        "capacity": 1.2,
+        "breadth": 0.3,
+        "completion": 1.4
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "elevenlabs-starter",
+      "providerId": "elevenlabs",
+      "name": "ElevenLabs Starter",
+      "price": {
+        "amount": 6,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "subscription",
+      "scores": {
+        "capacity": 2.1,
+        "breadth": 0.6,
+        "completion": 2.1
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "elevenlabs-creator",
+      "providerId": "elevenlabs",
+      "name": "ElevenLabs Creator",
+      "price": {
+        "amount": 22,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "subscription",
+      "scores": {
+        "capacity": 3.1,
+        "breadth": 0.6,
+        "completion": 2.5
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "leonardo-free",
+      "providerId": "leonardo",
+      "name": "Leonardo Free",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "free",
+      "scores": {
+        "capacity": 1.3,
+        "breadth": 0.3,
+        "completion": 1.4
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "leonardo-essential",
+      "providerId": "leonardo",
+      "name": "Leonardo Essential",
+      "price": {
+        "amount": 12,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "subscription",
+      "scores": {
+        "capacity": 2.7,
+        "breadth": 0.6,
+        "completion": 2.3
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "midjourney-basic",
+      "providerId": "midjourney",
+      "name": "Midjourney Basic",
+      "price": {
+        "amount": 10,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "subscription",
+      "scores": {
+        "capacity": 2.2,
+        "breadth": 0.6,
+        "completion": 2.2
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "firefly-free",
+      "providerId": "firefly",
+      "name": "Firefly Free",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "free",
+      "scores": {
+        "capacity": 1.1,
+        "breadth": 0.9,
+        "completion": 1.4
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "firefly-standard",
+      "providerId": "firefly",
+      "name": "Firefly Standard",
+      "price": {
+        "amount": 9.99,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "subscription",
+      "scores": {
+        "capacity": 2.6,
+        "breadth": 0.9,
+        "completion": 2.3
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "firefly-pro",
+      "providerId": "firefly",
+      "name": "Firefly Pro",
+      "price": {
+        "amount": 19.99,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "subscription",
+      "scores": {
+        "capacity": 3.1,
+        "breadth": 0.9,
+        "completion": 2.5
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "ideogram-legacy-free",
+      "providerId": "ideogram",
+      "name": "Ideogram Legacy Free",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "legacy",
+      "scores": {
+        "capacity": 0.5,
+        "breadth": 0.3,
+        "completion": 1
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "ideogram-plus",
+      "providerId": "ideogram",
+      "name": "Ideogram Plus",
+      "price": {
+        "amount": 20,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "subscription",
+      "scores": {
+        "capacity": 2.7,
+        "breadth": 0.6,
+        "completion": 2.2
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "canva-free",
+      "providerId": "canva",
+      "name": "Canva Free",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "free",
+      "scores": {
+        "capacity": 1.3,
+        "breadth": 0.9,
+        "completion": 1.7
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "canva-pro",
+      "providerId": "canva",
+      "name": "Canva Pro",
+      "price": {
+        "amount": 15,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "subscription",
+      "scores": {
+        "capacity": 2.6,
+        "breadth": 1.5,
+        "completion": 2.5
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "runway-free-trial",
+      "providerId": "runway",
+      "name": "Runway Free Trial",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "trial",
+      "scores": {
+        "capacity": 0.3,
+        "breadth": 0.9,
+        "completion": 1.3
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "runway-standard",
+      "providerId": "runway",
+      "name": "Runway Standard",
+      "price": {
+        "amount": 15,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "subscription",
+      "scores": {
+        "capacity": 2,
+        "breadth": 0.9,
+        "completion": 2.3
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "pixverse-free",
+      "providerId": "pixverse",
+      "name": "PixVerse Free",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "free",
+      "scores": {
+        "capacity": 1.2,
+        "breadth": 0.3,
+        "completion": 1.3
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "pixverse-standard",
+      "providerId": "pixverse",
+      "name": "PixVerse Standard",
+      "price": {
+        "amount": 10,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "subscription",
+      "scores": {
+        "capacity": 2.5,
+        "breadth": 0.3,
+        "completion": 2.2
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    },
+    {
+      "id": "poe-free",
+      "providerId": "poe",
+      "name": "Poe Free",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "period": "month",
+        "basis": "reference"
+      },
+      "accessType": "free",
+      "scores": {
+        "capacity": 1.1,
+        "breadth": 0.3,
+        "completion": 1.3
+      },
+      "specialistScore": null,
+      "productivity": null,
+      "value": null,
+      "verification": "provisional",
+      "assessment": {
+        "date": "2026-12-17",
+        "methodologyVersion": "1.0.0",
+        "confidence": "unverified",
+        "origin": "design-reference-2026-12-17"
+      },
+      "availability": {
+        "region": "Unverified",
+        "status": "unverified"
+      },
+      "allowances": null,
+      "restrictions": null
+    }
+  ],
+  "researchFiles": {
+    "providerGuides": "provider-guides.v1.json",
+    "planReviews": "plan-reviews.v1.json"
+  }
+}
