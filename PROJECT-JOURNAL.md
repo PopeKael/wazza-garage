@@ -4,6 +4,13 @@ This is the public-facing record of decisions, experiments, failures, and useful
 
 Keep private credentials, personal information, unpublished material, and raw Knowledge Vault data outside this file and outside the public repository.
 
+## 2026-12-17 — Marketplace social image
+
+- Released the approved AI Marketplace Index graphic as a versioned 1200 × 630 PNG.
+- Added page-specific Open Graph and Twitter Card metadata. The homepage retains its own image.
+- Build and 25 tests passed. Public crawler requests and release hashes were verified.
+- Release commit `83c3894`. The private pre-release backup and rollback record were verified.
+
 ## 2026-12-17 — Homepage social image
 
 - Released the approved Garage Alchemy graphic as a versioned 1200 × 630 PNG.

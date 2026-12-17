@@ -39,3 +39,13 @@ Use the recorded complete backup. Preserve a separate copy of the failed release
 - Verified the remaining production files were unchanged. No container configuration or services were modified.
 - The verified private backup and rollback record are under `20261217-200232-social-image` in the Garage release-backup directory.
 - To roll back, restore `index.html` from the backup and remove the new image after checking its release hash.
+
+
+## 2026-12-17 — Marketplace social image
+
+- Released commit `83c3894785530962f01319732aff3aac2885bdac`.
+- Added the dedicated 1200 × 630 PNG at `/assets/ai-marketplace-index-social-v1.png` and page-specific sharing metadata for `/marketplace/`.
+- Build and all 25 regression tests passed. All 51 release files matched the SHA-256 manifest. The remaining production files were unchanged.
+- Public marketplace and image requests returned HTTP 200 for browser, Twitterbot and Facebook crawler user agents. The image MIME type and dimensions matched. The homepage image, marketplace JavaScript and data retained their expected hashes.
+- The verified private backup is `20261217-200734-marketplace-social` in the Garage release-backup directory.
+- To roll back, restore `marketplace/index.html` from the backup and remove the new image after checking its release hash.
