@@ -12,8 +12,10 @@
 <link rel="preload" as="image" href="/site-assets/hero-workshop-mobile.webp" media="(max-width: 760px)">
 <link rel="stylesheet" href="site-assets/site.css?v=20261217">
 <link rel="stylesheet" href="site-assets/cinematic.css?v=20261217">
+<link rel="stylesheet" href="site-assets/connection-field.css?v=20261217">
 <link rel="icon" href="assets/garage-emblem.svg" type="image/svg+xml">
 <script defer src="/site-assets/home-navigation.js?v=20261217"></script>
+<script type="module" src="/site-assets/connection-field.js"></script>
 <link rel="canonical" href="https://garage.dia.net.au/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://garage.dia.net.au/">
@@ -155,12 +157,20 @@
     <div class="band-shell">
       <p class="section-label">01 / The manifesto</p>
       <div class="manifesto-grid">
+        <div class="manifesto-text">
         <h2 class="section-kicker" id="manifesto-title">The right tools.<br><em>The right people.</em></h2>
         <div class="manifesto-copy">
           <p>Solving a problem is rarely just about knowing the answer. It is knowing what to examine, which tools to try, where to look next, and who already understands the terrain.</p>
           <p>A useful lead can come from a manual, a forum, a local expert, an old friend, or an experiment that did not go to plan. The trick is knowing how to connect the pieces.</p>
         </div>
-        <div class="orbit-word" aria-hidden="true">LOOK<br>AROUND<br>FIRST</div>
+        </div>
+        <figure class="connection-field" aria-labelledby="field-caption">
+          <button class="field-surface" type="button" aria-label="Send a ripple through the Connection Field" disabled>
+            <img class="field-fallback" src="/site-assets/connection-field.svg" alt="" width="440" height="420">
+            <canvas class="field-canvas" aria-hidden="true"></canvas>
+          </button>
+          <figcaption id="field-caption"><strong>Connection Field</strong><span>Ideas · People · Tools</span><span class="field-hint">Move or tap to send a ripple</span></figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -182,6 +192,7 @@
           </div>
           <h3>Practical AI<br>&amp; local computing</h3>
           <p>Notes on running useful tools close to home, with a bias toward understanding the machinery.</p>
+          <a class="github-source" href="https://github.com/PopeKael/MachineGlass" target="_blank" rel="noopener noreferrer" aria-label="MachineGlass source on GitHub (opens in a new tab)">GitHub · MachineGlass <span aria-hidden="true">↗</span></a>
           <a class="card-link" href="/ai/">Explore the AI Workshop <span aria-hidden="true">↗</span></a>
         </article>
 
@@ -192,6 +203,7 @@
           </div>
           <h3>Knowledge Vault<br>&amp; information systems</h3>
           <p>Experiments in keeping useful knowledge findable, durable, and connected to real life.</p>
+          <a class="github-source" href="https://github.com/PopeKael/Ariadne" target="_blank" rel="noopener noreferrer" aria-label="Ariadne source on GitHub (opens in a new tab)">GitHub · Ariadne <span aria-hidden="true">↗</span></a>
           <details class="bench-notes">
             <summary>Inspect bench notes</summary>
             <div class="bench-notes-body">
@@ -211,6 +223,7 @@
           </div>
           <h3>Websites, automation<br>&amp; infrastructure</h3>
           <p>Small static sites, dependable services, and the glue that makes a system less annoying.</p>
+          <a class="github-source" href="https://github.com/PopeKael/wazza-garage" target="_blank" rel="noopener noreferrer" aria-label="wazza-garage source on GitHub (opens in a new tab)">GitHub · wazza-garage <span aria-hidden="true">↗</span></a>
           <details class="bench-notes">
             <summary>Inspect bench notes</summary>
             <div class="bench-notes-body">
@@ -229,6 +242,7 @@
           </div>
           <h3>Photography<br>&amp; media enhancement</h3>
           <p>Ways to preserve, improve, organise, and share the images and stories already around us.</p>
+          <a class="github-source" href="https://github.com/PopeKael/wazzas-qcam" target="_blank" rel="noopener noreferrer" aria-label="Wazza’s QCam source on GitHub (opens in a new tab)">GitHub · Wazza’s QCam <span aria-hidden="true">↗</span></a>
           <details class="bench-notes">
             <summary>Inspect bench notes</summary>
             <div class="bench-notes-body">
@@ -247,6 +261,7 @@
           </div>
           <h3>Prototypes<br>&amp; experiments</h3>
           <p>Useful oddities, half-built ideas, and small tests that may eventually point somewhere.</p>
+          <a class="github-source" href="https://github.com/PopeKael/PhasaForge" target="_blank" rel="noopener noreferrer" aria-label="PhasaForge source on GitHub (opens in a new tab)">GitHub · PhasaForge <span aria-hidden="true">↗</span></a>
           <details class="bench-notes">
             <summary>Inspect bench notes</summary>
             <div class="bench-notes-body">

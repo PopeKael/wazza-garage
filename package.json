@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node scripts/build-marketplace.mjs",
+    "build": "node scripts/build-marketplace.mjs && node scripts/build-connection-field.mjs",
     "test": "node --test scripts/*.test.mjs",
     "preview": "python -m http.server 8086 --bind 127.0.0.1"
   }

@@ -1,0 +1,68 @@
+.manifesto .manifesto-grid {
+  grid-template-columns: minmax(0, 1.25fr) minmax(250px, .85fr);
+  gap: clamp(28px, 5vw, 84px);
+}
+.manifesto-text { min-width: 0; }
+.manifesto-copy { margin-top: clamp(20px, 2.5vw, 36px); }
+.connection-field {
+  width: 100%;
+  max-width: 440px;
+  margin: 0;
+  justify-self: center;
+  text-align: center;
+}
+.field-surface {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 440 / 420;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+  touch-action: pan-y pinch-zoom;
+}
+.field-surface:disabled { cursor: default; }
+.field-surface:focus-visible { outline: 3px solid #80531c; outline-offset: 3px; }
+.field-fallback, .field-canvas { display: block; width: 100%; height: 100%; }
+.field-canvas { display: none; position: absolute; inset: 0; }
+.field-ready .field-canvas { display: block; }
+.field-ready .field-fallback { visibility: hidden; }
+.connection-field figcaption {
+  display: flex;
+  margin-top: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 5px 12px;
+  color: #68472d;
+  font: 500 11px/1.5 var(--mono);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.connection-field figcaption strong { color: #85411f; }
+.field-hint { display: none; }
+.field-ready .field-hint { display: block; flex-basis: 100%; font-size: 10px; letter-spacing: .04em; }
+.project-card .github-source {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 12px;
+  border: 1px solid var(--card-accent);
+  border: 1px solid color-mix(in srgb, var(--card-accent) 55%, transparent);
+  border-radius: 7px;
+  color: var(--text);
+  background: rgba(255, 255, 255, .045);
+  font: 600 .9rem var(--sans);
+  text-decoration: none;
+}
+.project-card .github-source:hover { border-color: var(--card-accent); color: var(--card-accent); }
+.project-card .github-source span { color: var(--card-accent); }
+@media (max-width: 760px) {
+  .manifesto .manifesto-grid { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .connection-field { max-width: 360px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .field-surface { scroll-behavior: auto; }
+}
